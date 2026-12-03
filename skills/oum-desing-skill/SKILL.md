@@ -1,6 +1,6 @@
 ---
 name: oum-desing-skill
-description: Oum's "Design Avengers" — an end-to-end workflow for designing and building a polished web page (landing page, home page, portfolio, event or product page, hero section) in the right order — research, direction, build, motion, polish, review, verify — calling only the tools the request needs, with a fallback for every tool. Use it whenever the user wants to design, build, redesign or restyle a public web page, asks to make one look premium, award-level or less generic, asks for motion, 3D, WebGL, gradients or an Apple-style look, or says "assemble", "design avengers" or "oum design".
+description: Oum's "Design Avengers" — an end-to-end workflow for designing and building a polished web page (landing page, home page, portfolio, event or product page, hero section) or a fast SaaS app prototype (dashboard, auth, onboarding, settings, pricing — e.g. for a hackathon MVP) in the right order — research, direction, build, motion, polish, review, verify — calling only the tools the request needs, with a fallback for every tool and only free, open-source sources for the SaaS track. Use it whenever the user wants to design, build, redesign or restyle a public web page or a SaaS/app UI prototype, asks to make one look premium, award-level or less generic, asks for motion, 3D, WebGL, gradients or an Apple-style look, wants to fast-track a hackathon or MVP frontend, or says "assemble", "design avengers" or "oum design".
 ---
 
 # Oum's Design Avengers
@@ -45,6 +45,7 @@ the final look-and-fix.
 | "Make it look like Apple" / Liquid Glass | 2 with the Apple guide, 5, 6, 7 |
 | Art, 3D models, textures, animated illustrations | Asset guide, then 3, 7 |
 | A custom animated gradient | Gradient guide, then 3, 7 |
+| A SaaS app, dashboard, admin panel or hackathon MVP prototype | **SaaS track** below (S0 → S6), then 5, 6, 7. Skip cinematic motion and 3D unless asked |
 
 ## The steps
 
@@ -101,7 +102,7 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 | Nick Fury | 2 | `design-taste-frontend` skill | Commits to one non-generic direction | install | Follow step 2 above |
 | Wakanda | 2, 5 | `apple-design` skill | Apple-style restraint and Liquid Glass | install | Follow the Apple guide below |
 | Iron Man | 3 | Frontend and React skills | Clean, fast component code | install | Follow the project's own conventions |
-| Falcon | 3 | **shadcn/ui** | The one general component library: buttons, forms, dialogs, menus, tabs, cards | none (npm) | Build simple accessible components by hand |
+| Falcon | 3 | **shadcn/ui** (React + Tailwind; `npx shadcn@latest add button` copies the component code into the project) | The one general component library: buttons, forms, dialogs, menus, tabs, cards | none (npm) | Not React but uses Tailwind (plain HTML, Vue, Svelte…) → **daisyUI**, the same kind of ready components as a Tailwind plugin (`@plugin "daisyui";`); no Tailwind → build simple accessible components by hand |
 | Jarvis | 3, 4 | Context7 MCP | Current official docs for any library | connect | Read the library's official docs site |
 | Thor | 4 | `animate` skill + Framer Motion / GSAP / CSS | Purposeful motion at 60 fps | install / none | Use the motion guide below |
 | Captain Marvel | 4 | Three.js, React Three Fiber, GLSL, TSL; Three.js MCP | 3D, particles, shaders, GPU physics | none (npm); MCP: connect | Use the 3D guide below |
@@ -113,6 +114,138 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 | Captain America | 6 | `impeccable` skill | Design critique and fixes | install | Follow step 6 above |
 | Hawkeye | 7 | Browser tool (built-in pane, browser extension or Playwright) | Screenshots, console errors, responsive checks | connect | Ask the user to check and share screenshots |
 | Hulk | 7 | `break-ui` skill | Stress-tests long text, empty states, odd sizes | install | Follow step 7 above |
+
+## SaaS track: fast app prototypes (hackathons, MVPs)
+
+The goal is a clickable app that looks real in a demo, within hours. Start
+from free, open-source code, not a blank page or a paid gallery. Use only
+the sources in the table below. Paid galleries such as SaaS Interface ($39
+one-off) or Mobbin Pro are optional extras the user may already own; never
+require them.
+
+**S0. Briefing (5 minutes).** Learn the product in one sentence, the user,
+the **one core action** the demo must show (e.g. "upload a CSV and see
+insights"), and the stack. Ask only what you can't infer.
+
+**S1. Screen list.** Plan screens in this order, so there's always something
+to demo if time runs out:
+1. App shell: sidebar, top bar, user menu, command palette (⌘K)
+2. **Core action flow**: the screen(s) that do the one thing
+3. Main dashboard: KPI cards, one chart, one recent-activity table
+4. Sign in / sign up
+5. Onboarding (2–3 steps) and **empty states** for every list
+6. Settings (profile, team, billing tab)
+7. Pricing page (3 tiers), only if the pitch needs it
+
+**S2. Pick a starting point** (from the verified table):
+- Next.js + want everything prebuilt → clone **`satnaing/shadcn-admin`**
+  (Vite) or **`Kiranism/next-shadcn-dashboard-starter`** (Next.js).
+- Need auth + Stripe billing wired → **`nextjs/saas-starter`**.
+- Existing project or another React setup → add **shadcn/ui blocks**:
+  `npx shadcn@latest add dashboard-01 sidebar-07 login-03 signup-01`.
+- Analytics-heavy screens → **Tremor** components and blocks.
+
+**S3. References (free).** Look at 3–5 real screens for the core flow:
+screenshot the free tiers of real SaaS apps in the browser tool, browse
+Mobbin's free tier (limited apps, 3 collections), and read the shadcn and
+Tremor block previews. Learn layout and patterns; never copy a product's
+branding.
+
+**S4. Direction, app-style.** One accent colour, a neutral base, one font
+family (two at most), 4px or 8px spacing grid, a dense-but-calm table style,
+light and dark themes from shadcn's CSS variables. For a stronger look, use
+the `design-taste-frontend` skill in its app-screens mode.
+
+**S5. Fake it convincingly.** Seed realistic data with **Faker** (fixed seed
+so screenshots stay the same), serve it through **MSW** mock handlers or a
+local JSON file, and simulate latency so loading skeletons show. Toasts with
+**Sonner**, forms with **React Hook Form + Zod**, tables with **TanStack
+Table**, charts with **Recharts** (what shadcn charts use), icons with
+**Lucide**. Add a real backend only if the demo needs it: **Supabase** or
+**Better Auth + Drizzle**.
+
+**S6. Demo-proof.** Every screen has loading, empty and error states; the
+core flow works end to end with no dead buttons; a seeded demo account logs
+in with one click; it works on a phone width. Then run steps 5, 6 and 7.
+
+### Page gallery: prebuilt pages to copy (all free, open source)
+
+A bundle of real, working pages, grouped by what the screen does. Pick the
+page, copy it from the repo path, then rename, recolour and re-seed it.
+Paths were checked in each repo's main branch on 2026-12-03.
+
+**A = `satnaing/shadcn-admin`** (Vite + TanStack Router, MIT, no paid services)
+**K = `Kiranism/next-shadcn-dashboard-starter`** (Next.js 16, MIT; auth uses
+Clerk and errors use Sentry, both hosted services: swap in Better Auth or
+remove them if you want no sign-ups)
+**S = `nextjs/saas-starter`** (Next.js, MIT; Postgres + Stripe test mode)
+**B = shadcn/ui blocks** (`npx shadcn@latest add <name>`)
+**T = Tremor** templates (`tremorlabs/template-*`) and blocks.tremor.so
+
+| Page you need | Copy from | Includes |
+|---|---|---|
+| App shell: sidebar, collapsible nav, top bar, user menu | B `sidebar-07` (collapses to icons), `sidebar-03` (submenus); A `src/routes/_authenticated/route.tsx` | Sidebar toggle, mobile drawer, breadcrumbs |
+| Dashboard: KPI numbers + charts + table | B `dashboard-01`; A `src/features/dashboard`; K `src/app/dashboard/overview` (area, bar, pie stats, recent sales) | Stat cards, area/bar/pie charts, data table |
+| Analytics-heavy dashboard | T `template-dashboard`, `template-insights`, `template-overview` | KPI rows, line/bar/donut charts, filters |
+| **CRUD table**: list, search, filter, sort, paginate, create/edit/delete | A `src/features/users`, `src/features/tasks`; K `src/app/dashboard/product` + `src/app/api/products` | TanStack Table, row actions, dialogs, bulk select |
+| Record detail / edit form | K `src/app/dashboard/product/[productId]`; K `src/app/dashboard/forms/sheet-form` (edit in side sheet) | Zod-validated form, save and cancel |
+| Forms: basic, advanced, multi-step wizard | K `src/app/dashboard/forms/basic`, `/advanced`, `/multi-step` | React Hook Form + Zod, stepper |
+| Database or record browser | T `template-database` | Table-first data view |
+| Planner / kanban board | K `src/app/dashboard/kanban`; T `template-planner` | Drag-and-drop columns |
+| **Settings with toggles**: profile, account, appearance, notifications, display | A `src/features/settings/*` | Switches, theme toggle, radio groups, save bar |
+| Team / workspace settings | K `src/app/dashboard/workspaces`, `/workspaces/team`; S `app/(dashboard)/dashboard/page.tsx` | Members list, invite, roles |
+| Security / activity log | S `app/(dashboard)/dashboard/security`, `/activity` | Password change, delete account, audit feed |
+| Billing / plans | K `src/app/dashboard/billing`; S `app/(dashboard)/pricing` | Plan cards, Stripe checkout (test mode) |
+| Notifications inbox | K `src/app/dashboard/notifications` | List with read/unread |
+| Chat / AI chat | A `src/features/chats`; K `src/app/dashboard/chat`, `/ai-chat` | Message list, composer |
+| Apps / integrations grid | A `src/features/apps` | Connect/disconnect toggles, filter |
+| Sign in, sign up, OTP, forgot password | B `login-01…05`, `signup-01…05`; A `src/features/auth/*` | Split-image and centred layouts |
+| Error pages: 401, 403, 404, 500, maintenance | A `src/features/errors` | Ready-made states |
+| Help centre | A `src/routes/_authenticated/help-center` | Simple support page |
+
+**"Like Linear / Stripe / Vercel"**: when the user names a popular product,
+screenshot its public or free-tier screens in the browser tool to learn its
+patterns (density, spacing, nav, table style). Then build from the gallery
+above with original branding. Never copy a real product's logo, name,
+illustrations or pixel-exact layout, and never present the prototype as
+that product.
+
+**Assemble fast:** shell first (sidebar + nav + theme toggle), then the core
+CRUD page wired to Faker + MSW data, then dashboard, settings, auth. Keep one
+`lib/mock-data.ts` (Faker, fixed seed) feeding every page so numbers agree
+across screens.
+
+### Verified free and open-source sources (checked 2026-12-03)
+
+Licences read from each GitHub repo's licence file or npm; "active" means
+the repo was not archived and had commits in 2025–2026. Re-check a licence
+before shipping commercially.
+
+| Source | What you get | Licence | Status |
+|---|---|---|---|
+| shadcn/ui (`shadcn-ui/ui`), ui.shadcn.com/blocks | Components + blocks: dashboard-01, sidebar-01…16, login-01…05, signup-01…05, charts | MIT | Active; blocks page says "Open Source. Free forever."; block registry URLs tested (HTTP 200) |
+| `satnaing/shadcn-admin` | Full admin dashboard: tables, settings, auth pages, dark mode (Vite + React) | MIT | Active |
+| `Kiranism/next-shadcn-dashboard-starter` | Next.js dashboard starter with auth, tables, forms | MIT | Active |
+| `nextjs/saas-starter` | Next.js SaaS with auth, Stripe billing, team settings, Postgres | MIT | Not archived; last commit Dec 2025 |
+| `shadcn-ui/taxonomy` | Example Next.js app: auth, dashboard, billing, docs | MIT | Not archived; older Next.js patterns |
+| Tremor (`tremorlabs/tremor`), blocks.tremor.so | Dashboard/chart components; blocks and templates | Apache-2.0 (components), MIT (blocks) | Blocks site: "now free and open-source" |
+| Tremor templates (`tremorlabs/template-dashboard`, `-insights`, `-overview`, `-database`, `-planner`) | Full dashboard apps | MIT (`template-dashboard-oss`: Apache-2.0) | Not archived; commits Dec 2025–Jan 2026 |
+| Origin UI → `cosscom/ui` | Extra shadcn-style components (inputs, tables, steppers) | MIT | Active (repo moved from `origin-space/originui`) |
+| Recharts | Charts | MIT | Active |
+| TanStack Table | Sorting, filtering, paginated tables | MIT | Active |
+| React Hook Form + Zod | Forms and validation | MIT, MIT | Active |
+| Sonner, cmdk (`dip/cmdk`) | Toasts; ⌘K command palette | MIT, MIT | Active |
+| Lucide | Icons | ISC | Active |
+| Faker (`@faker-js/faker`) | Realistic seeded fake data | MIT | Active |
+| MSW (`mswjs/msw`) | Mock API in the browser and Node | MIT | Active |
+| Supabase | Postgres, auth, storage (self-host or hosted) | Apache-2.0 | Active; hosted free tier not verified here |
+| Better Auth, Drizzle ORM | Auth library; type-safe ORM | MIT, Apache-2.0 | Active |
+| Mobbin (free tier) | Real app screen gallery | Proprietary, $0 plan | Limited apps, no flows, max 3 collections |
+
+**Not used:** SaaS Interface (paid: $39 one-off, no free tier),
+`vercel/nextjs-subscription-payments` and `pocketbase/pocketbase` (archived
+on GitHub when checked), Refero and Figma Community (free access could not
+be verified).
 
 ## Motion guide: pick one tool per effect
 
