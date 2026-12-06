@@ -32,7 +32,7 @@ This skill gives them a design team's discipline instead:
 | Problem | What the skill does |
 |---|---|
 | Generic, template-looking pages | Commits to **one** design direction taken from the subject |
-| Too many tools, wasted effort | **Routes** each request to only the steps it needs |
+| Too many tools, wasted effort | A **chooser** picks what to use and what to skip from your chat, your project and the kind of site, then **routes** to only the steps needed |
 | Breaks when a tool is missing | Every tool has a **written fallback** |
 | Surprise logins and paid plans | Marks each tool's **needs**: none, install, connect or sign-in |
 | "Looks fine in code" but not on screen | Always **verifies** in a real browser at desktop and phone sizes |

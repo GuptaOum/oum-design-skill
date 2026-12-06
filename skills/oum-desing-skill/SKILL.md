@@ -13,7 +13,8 @@ the final look-and-fix.
 
 ## How to use this skill
 
-1. **Route the request.** Find the closest row in the routing table and run
+1. **Choose, then route.** Use the chooser to decide what fits this site and
+   what to leave out, then find the closest row in the routing table and run
    only those steps.
 2. **For each step, check the toolbox.** If the tool is available, use it.
    If it isn't, or it needs a sign-in the user hasn't done, use the fallback.
@@ -31,6 +32,69 @@ the final look-and-fix.
    don't ask again for the same tool in the same task.
 4. **Finish with step 7 (Verify).** Code that compiles is not a page that
    looks right.
+
+## Chooser: what to use and what to skip
+
+Decide from the **chat**, the **project** and the **kind of site**, in four
+quick looks. Don't ask the user what these already answer.
+
+**1. Read the chat.** Note what the user asked for, links or screenshots they
+gave, and everything they liked or refused earlier. A refusal ("no green
+dots", "too technical") holds for the whole chat.
+
+| The user says… | Use | Skip |
+|---|---|---|
+| "simple", "clean", "minimal", "professional" | Space, one accent colour, plain CSS hovers | Magic UI, 3D, gradients, video |
+| "premium", "wow", "award-winning" | Research on Awwwards, one strong hero moment | More than one big effect |
+| "fast", "hackathon", "today" | SaaS track, ready pages and sections | Custom 3D, long research |
+| "messy", "confusing", "too technical" | App screen patterns, fewer things on screen | New features, new decoration |
+| "like <product>" | Screenshots of that product for its patterns | Its logo, name or exact layout |
+| "don't change much", "just fix" | Steps 5, 6 and 7 | Redesign, new libraries |
+
+**2. Read the project** (`package.json`, the styles, one or two pages).
+
+| The project has… | Components from | Don't add |
+|---|---|---|
+| Its own components or a UI library already | That library | A second one |
+| React + Tailwind | shadcn/ui; HyperUI for sections | daisyUI, unless it is already there |
+| Tailwind without React | daisyUI; HyperUI for sections | shadcn/ui, Magic UI |
+| No Tailwind | Its own CSS, components by hand | Tailwind, just to use a library |
+| Nothing yet | React + Tailwind + shadcn/ui for an app; HTML + Tailwind + HyperUI for a simple page | More tools than the page needs |
+
+Icons and fonts follow the same rule: keep what is there; otherwise Lucide and
+one good font.
+
+**3. Name the kind of site.**
+
+| Kind of site | Look for ideas at | Motion | Good extras | Skip |
+|---|---|---|---|---|
+| Landing or product page | Awwwards, the web | Medium | HyperUI, up to two Magic UI effects | Dashboard parts |
+| Portfolio, event, creative | Awwwards | High, one big moment | AnimatedWebs, 3D, gradients | Tables, dense layouts |
+| SaaS app, dashboard, admin, files | Mobbin, SaaS Interface | Low: hovers, skeletons | shadcn/ui, Tremor for charts | Awwwards, Magic UI, 3D, video |
+| Shop | Shops in the same trade | Low to medium | HyperUI product and cart sections | Anything that slows the page or hides Buy |
+| Blog, docs, school, government | Clear reading sites | Very low | Good type, search, contents list | Effects, video backgrounds |
+
+A site with both (a landing page and an app behind it) gets a row for each part,
+with the same colours and font.
+
+**4. If the clues disagree**, the higher one wins: the user's latest words →
+their brand or Figma file → what the project already uses → the kind of site →
+this skill's defaults. Still unsure, and it changes the result? Ask **one**
+question with your pick first. Otherwise choose, and say it in the plan line:
+*"App screen, plain CSS project: using App screen patterns and Lucide; skipping
+Magic UI and 3D."*
+
+**Where to look next** (read only the parts you need):
+
+| You need… | Go to |
+|---|---|
+| Which steps to run | Routing |
+| A tool's fallback, or whether it needs a sign-in | Toolbox |
+| A whole app or a ready page to copy | SaaS track, Page gallery |
+| A file page or home screen | App screen patterns |
+| Something to move | Motion guide |
+| 3D, particles, shaders | 3D guide |
+| Apple look, pictures and textures, gradients | Apple, Asset and Gradient guides |
 
 ## Routing: what to run for each request
 
