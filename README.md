@@ -100,6 +100,8 @@ Each tool is a hero with one job. They don't all fight every battle.
 | `VI` Vision | Figma | Figma designs to code | 0 |
 | `IM` Iron Man | Frontend and React skills | Builds the page | 3 |
 | `FA` Falcon | shadcn/ui | Buttons, forms, menus, dialogs | 3 |
+| `AM` Ant-Man | HyperUI | Page sections to copy | 3 |
+| `LK` Loki | Magic UI | Animated landing-page pieces | 3, 4 |
 | `JA` Jarvis | Context7 | Latest library docs | 3, 4 |
 | `TH` Thor | Framer Motion, GSAP, CSS | Motion | 4 |
 | `WK` Wakanda | Apple design | Apple look and Liquid Glass | 2, 5 |
@@ -122,7 +124,7 @@ more when connected; the agent asks before using them.
 
 | Needs | Tools |
 |---|---|
-| **None** | shadcn/ui, Framer Motion, GSAP, Three.js, React Three Fiber, LottieFiles (playback), Poly Haven, ambientCG |
+| **None** | shadcn/ui, HyperUI, Magic UI, Framer Motion, GSAP, Three.js, React Three Fiber, LottieFiles (playback), Poly Haven, ambientCG |
 | **Install** (a skill) | design-taste-frontend, apple-design, emil-design-eng, impeccable, break-ui, frontend and React skills |
 | **Connect** (a server, no account) | Awwwards, Scrapling, Context7, browser tool, Three.js MCP |
 | **Sign-in** (your account) | AnimatedWebs (component code needs a paid plan), Figma, Spline (daily call limit), Unicorn Studio |

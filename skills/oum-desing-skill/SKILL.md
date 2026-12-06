@@ -105,6 +105,8 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 | Wakanda | 2, 5 | `apple-design` skill | Apple-style restraint and Liquid Glass | install | Follow the Apple guide below |
 | Iron Man | 3 | Frontend and React skills | Clean, fast component code | install | Follow the project's own conventions |
 | Falcon | 3 | **shadcn/ui** (React + Tailwind; `npx shadcn@latest add button` copies the component code into the project) | The one general component library: buttons, forms, dialogs, menus, tabs, cards | none (npm) | Not React but uses Tailwind (plain HTML, Vue, Svelte…) → **daisyUI**, the same kind of ready components as a Tailwind plugin (`@plugin "daisyui";`); no Tailwind → build simple accessible components by hand |
+| Ant-Man | 3 | **HyperUI** (plain HTML + Tailwind v4; add `.md` to any hyperui.dev component page to read its code, index at `hyperui.dev/llms.txt`) | Whole page sections to copy: headers, features, pricing, FAQs, footers, app shells | none | Build the section with Falcon's components |
+| Loki | 3, 4 | **Magic UI** (React + Tailwind, installs like shadcn/ui: `npx shadcn@latest add @magicui/bento-grid`) | Ready animated pieces for landing pages: text effects, marquees, bento grids, moving backgrounds | none (npm) | Build the effect with the motion guide |
 | Jarvis | 3, 4 | Context7 MCP | Current official docs for any library | connect | Read the library's official docs site |
 | Thor | 4 | `animate` skill + Framer Motion / GSAP / CSS | Purposeful motion at 60 fps | install / none | Use the motion guide below |
 | Captain Marvel | 4 | Three.js, React Three Fiber, GLSL, TSL; Three.js MCP | 3D, particles, shaders, GPU physics | none (npm); MCP: connect | Use the 3D guide below |
@@ -284,6 +286,8 @@ before shipping commercially.
 | TanStack Table | Sorting, filtering, paginated tables | MIT | Active |
 | React Hook Form + Zod | Forms and validation | MIT, MIT | Active |
 | Sonner, cmdk (`dip/cmdk`) | Toasts; ⌘K command palette | MIT, MIT | Active |
+| HyperUI (`markmead/hyperui`) | Copy-paste Tailwind sections and app parts | MIT | Active (checked 2026-12-07) |
+| Magic UI (`magicuidesign/magicui`) | Animated landing-page components | MIT | Active (checked 2026-12-07); its Pro templates are paid, don't need them |
 | Lucide | Icons | ISC | Active |
 | Geist (`@fontsource-variable/geist`) | Clean app font, self-hosted | OFL-1.1 | v5.3.1 checked 2026-12-07 |
 | Faker (`@faker-js/faker`) | Realistic seeded fake data | MIT | Active |
@@ -399,6 +403,9 @@ sharp at any size and can react to the mouse or scroll.
 
 - Call only the tools the request needs, and name them first.
 - One design direction, never a blend.
+- One component library per project. HyperUI sections and Magic UI effects get
+  the project's own colours, font and spacing. At most two Magic UI effects on
+  a landing page, none on app screens.
 - Check current library docs before writing library code; match the version in `package.json`.
 - Respect `prefers-reduced-motion`; pause video, WebGL and animation off screen.
 - Keep media light: compress video, lazy-load embeds, add poster frames.
