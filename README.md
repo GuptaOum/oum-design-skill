@@ -62,6 +62,7 @@ Ask for any web design task, or start with **"assemble"**,
 | "Add a particle hero" | Research, 3D guide, verify |
 | "Make it feel like Apple" | Apple guide, polish, review, verify |
 | "I need an animated gradient background" | Gradient guide, build, verify |
+| "My files page is messy" / "My dashboard is too technical" | App screen patterns, polish, review, verify |
 | "Build a SaaS prototype for our hackathon" | SaaS track: screen list, prebuilt pages, fake data, demo-proofing |
 
 ---
@@ -136,6 +137,7 @@ more when connected; the agent asks before using them.
 | **3D** | How Three.js renders, vertex / fragment / compute shaders, four levels of shader code, a TSL example, GPU particles |
 | **Apple** | Apple's design habits; Liquid Glass as CSS frosted glass or true refraction |
 | **Assets** | Free 3D, WebGL effects, animated illustrations and CC0 textures, with licence notes |
+| **App screens** | How to lay out a file page and a calm home screen, with the mistakes to check for |
 | **Gradients** | Video export, live coded gradients, ready WebGL gradients and plain CSS |
 
 ---

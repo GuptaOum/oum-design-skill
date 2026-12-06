@@ -1,6 +1,6 @@
 ---
 name: oum-desing-skill
-description: Oum's "Design Avengers" — an end-to-end workflow for designing and building a polished web page (landing page, home page, portfolio, event or product page, hero section) or a fast SaaS app prototype (dashboard, auth, onboarding, settings, pricing — e.g. for a hackathon MVP) in the right order — research, direction, build, motion, polish, review, verify — calling only the tools the request needs, with a fallback for every tool and only free, open-source sources for the SaaS track. Use it whenever the user wants to design, build, redesign or restyle a public web page or a SaaS/app UI prototype, asks to make one look premium, award-level or less generic, asks for motion, 3D, WebGL, gradients or an Apple-style look, wants to fast-track a hackathon or MVP frontend, or says "assemble", "design avengers" or "oum design".
+description: Oum's "Design Avengers" — an end-to-end workflow for designing and building a polished web page (landing page, home page, portfolio, event or product page, hero section) or a fast SaaS app prototype (dashboard, file manager, auth, onboarding, settings, pricing — e.g. for a hackathon MVP) in the right order — research, direction, build, motion, polish, review, verify — calling only the tools the request needs, with a fallback for every tool and only free, open-source sources for the SaaS track. Use it whenever the user wants to design, build, redesign or restyle a public web page or a SaaS/app UI prototype, asks to make one look premium, award-level or less generic, asks for motion, 3D, WebGL, gradients or an Apple-style look, wants to fast-track a hackathon or MVP frontend, or says "assemble", "design avengers" or "oum design".
 ---
 
 # Oum's Design Avengers
@@ -46,13 +46,15 @@ the final look-and-fix.
 | Art, 3D models, textures, animated illustrations | Asset guide, then 3, 7 |
 | A custom animated gradient | Gradient guide, then 3, 7 |
 | A SaaS app, dashboard, admin panel or hackathon MVP prototype | **SaaS track** below (S0 → S6), then 5, 6, 7. Skip cinematic motion and 3D unless asked |
+| One app screen: "the files page is messy", "the dashboard is too technical" | 0, S3, **App screen patterns**, 5, 6, 7 |
 
 ## The steps
 
 **0. Briefing.** Learn the page's purpose, audience, the one action a
 visitor should take, the content, and any brand (logo, colours, fonts) or
 Figma file. Read the project to learn its stack. Ask only what you can't
-infer. If the page already exists, look at it first, then ask: **polish**
+infer. If the page already exists, look at it first, then, unless the user
+already said which, ask: **polish**
 (keep the design, fix issues), **critique only**, or **full redesign kept
 separate** (new branch or page). Recommend polish unless it looks generic
 or broken.
@@ -119,8 +121,8 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 
 The goal is a clickable app that looks real in a demo, within hours. Start
 from free, open-source code, not a blank page or a paid gallery. Use only
-the sources in the table below. Paid galleries such as SaaS Interface ($39
-one-off) or Mobbin Pro are optional extras the user may already own; never
+the sources in the table below. The paid parts of galleries such as SaaS
+Interface or Mobbin are optional extras the user may already own; never
 require them.
 
 **S0. Briefing (5 minutes).** Learn the product in one sentence, the user,
@@ -147,8 +149,8 @@ to demo if time runs out:
 
 **S3. References (free).** Look at 3–5 real screens for the core flow:
 screenshot the free tiers of real SaaS apps in the browser tool, browse
-Mobbin's free tier (limited apps, 3 collections), and read the shadcn and
-Tremor block previews. Learn layout and patterns; never copy a product's
+Mobbin's free tier (limited apps, 3 collections), look at SaaS Interface's
+free category previews, and read the shadcn and Tremor block previews. Learn layout and patterns; never copy a product's
 branding.
 
 **S4. Direction, app-style.** One accent colour, a neutral base, one font
@@ -215,6 +217,53 @@ CRUD page wired to Faker + MSW data, then dashboard, settings, auth. Keep one
 `lib/mock-data.ts` (Faker, fixed seed) feeding every page so numbers agree
 across screens.
 
+### App screen patterns: file pages and calm home screens
+
+Rules for two screens people often find "messy" or "too technical". They come
+from real redesigns, not from a template, so keep the project's own look.
+
+**House style (when the project has no brand of its own).** Warm dark grey
+background, one accent colour, one font (**Geist**), plenty of space. Say
+status in plain words ("Connected and ready", "Last seen 2 hours ago"), not
+glowing green dots; red is only for something wrong. Everyday words on every
+label: "Server storage", not "Vault instance".
+
+**File page** (file manager, media library, documents), like Dropbox or
+Google Drive:
+1. **Top:** one title, a switch if files live in more than one place, one
+   search box and **one** main button (Upload). Nothing else.
+2. **Finding your way:** breadcrumbs where every part is a link, an Up button,
+   and on wide screens a left panel with quick places (Photos, Downloads…)
+   above a folder tree that loads each folder when it is opened. The browser's
+   **Back** button must go to the previous folder; if folder names are private,
+   keep the path in the router's history state, not in the address, because
+   servers log addresses.
+3. **Contents:** folders first as small cards, then files as cards with real
+   picture previews, or a coloured icon per file type. Offer grid and list,
+   and sorting by name, date and size. Load previews only when on screen.
+4. **Click a file:** a details panel on the right with a big preview, Download
+   and Delete, then type, size, date and place. Esc closes it. Rows stay clean:
+   at most Download and "…" on each.
+5. **Quiet extras** in a thin bottom bar: number of items, space used, Show
+   hidden files (off by default).
+6. **States:** skeleton cards while loading, a short sentence when empty, and
+   when locked or signed out **only** the one thing to do (the password box).
+7. **Phone width:** hide the tree, show the quick places as buttons, and open
+   details over the list.
+
+**Home or overview page.** Answer two questions: is it working, and what can I
+do? Show the name, one plain status line, 3–4 big tiles for the main actions
+and at most one helper strip. Leave out IDs, addresses, versions and raw
+numbers; put settings on the page that uses them and rare or risky actions in
+a "…" menu. If people come to read numbers (sales, analytics), use the
+dashboard from the gallery above instead.
+
+**Check these, they broke before:**
+- Short class names (`.folder`, `.app`) clash with other styles: prefix them.
+- Phone overflow: use `minmax(0, 1fr)` in grids and `min-width: 0` in flex rows.
+- Dates from different sources (numbers and text): convert before sorting.
+- Private previews: forget them, and close the panel, when the user locks.
+
 ### Verified free and open-source sources (checked 2026-12-03)
 
 Licences read from each GitHub repo's licence file or npm; "active" means
@@ -236,14 +285,15 @@ before shipping commercially.
 | React Hook Form + Zod | Forms and validation | MIT, MIT | Active |
 | Sonner, cmdk (`dip/cmdk`) | Toasts; ⌘K command palette | MIT, MIT | Active |
 | Lucide | Icons | ISC | Active |
+| Geist (`@fontsource-variable/geist`) | Clean app font, self-hosted | OFL-1.1 | v5.3.1 checked 2026-12-07 |
 | Faker (`@faker-js/faker`) | Realistic seeded fake data | MIT | Active |
 | MSW (`mswjs/msw`) | Mock API in the browser and Node | MIT | Active |
 | Supabase | Postgres, auth, storage (self-host or hosted) | Apache-2.0 | Active; hosted free tier not verified here |
 | Better Auth, Drizzle ORM | Auth library; type-safe ORM | MIT, Apache-2.0 | Active |
-| Mobbin (free tier) | Real app screen gallery | Proprietary, $0 plan | Limited apps, no flows, max 3 collections |
+| Mobbin (free tier) | Real app screen gallery | Proprietary, free plan | Limited apps, no flows, max 3 collections |
+| SaaS Interface (`saasinterface.com/pages/<kind>/`, e.g. `library`) | Real SaaS screens by page type | Proprietary, look only | About 9 previews per category without signing in (seen 2026-12-07); the rest is paid |
 
-**Not used:** SaaS Interface (paid: $39 one-off, no free tier),
-`vercel/nextjs-subscription-payments` and `pocketbase/pocketbase` (archived
+**Not used:** `vercel/nextjs-subscription-payments` and `pocketbase/pocketbase` (archived
 on GitHub when checked), Refero and Figma Community (free access could not
 be verified).
 
