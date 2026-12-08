@@ -1,12 +1,12 @@
 # Oum's Design Avengers
 
-**A web design workflow skill for coding agents.** It turns "design me a
-website" into a clear, repeatable process, calling only the tools a request
-needs and falling back gracefully when one is missing.
+**One plugin for modern web design and frontend development.** A design
+workflow plus nine specialist skills, so a coding agent can research, design,
+build, animate, review and verify a website with discipline.
 
-[![Version](https://img.shields.io/github/v/release/GuptaOum/oum-design-skill?label=version)](https://github.com/GuptaOum/oum-design-skill/releases)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-![Cost](https://img.shields.io/badge/cost-free-success)
+[![Version](https://img.shields.io/github/v/release/GuptaOum/oum-design-skill?label=version)](https://github.com/GuptaOum/oum-design-skill/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#license)
+![Skills](https://img.shields.io/badge/skills-10-informational)
 
 ---
 
@@ -14,10 +14,11 @@ needs and falling back gracefully when one is missing.
 
 - [Why](#why)
 - [Install](#install)
+- [What's included](#whats-included)
 - [Usage](#usage)
 - [How it works](#how-it-works)
 - [The team](#the-team)
-- [What needs a sign-in](#what-needs-a-sign-in)
+- [Connectors](#connectors)
 - [Built-in guides](#built-in-guides)
 - [Contributing](#contributing)
 - [License](#license)
@@ -43,9 +44,33 @@ This skill gives them a design team's discipline instead:
 
 | Method | How |
 |---|---|
-| **Plugin marketplace** | `/plugin install oum-design-skill --marketplace GuptaOum/oum-design-skill` |
-| **Plugin zip** | Download `oum-design-plugin-*.zip` from [Releases](https://github.com/GuptaOum/oum-design-skill/releases/latest) and upload it as a plugin |
-| **Manual** | Copy `skills/oum-desing-skill/SKILL.md` into your agent's skills directory |
+| **Plugin marketplace** (recommended) | `/plugin install oum-design-skill --marketplace GuptaOum/oum-design-skill` |
+| **Plugin zip** | Download `oum-design-plugin-*.zip` (about 31 MB) from the [latest release](https://github.com/GuptaOum/oum-design-skill/releases/latest) and upload it as a plugin |
+| **Manual** | Copy the folders in `skills/` into your agent's skills directory |
+
+> Already have some of these skills installed on their own? Remove those
+> copies so each one appears only once.
+
+---
+
+## What's included
+
+| Skill | What it does | Author | Licence |
+|---|---|---|---|
+| **oum-desing-skill** | The workflow that ties everything together | GuptaOum | MIT |
+| design-taste-frontend | Art direction that avoids generic design | [Leonxlnx](https://github.com/Leonxlnx/taste-skill) | MIT |
+| impeccable | Design critique, audit and polish | [pbakaus](https://github.com/pbakaus/impeccable) | Apache-2.0 |
+| apple-design | Apple-style interaction and materials | [Emil Kowalski](https://github.com/emilkowalski/skills) | MIT |
+| emil-design-eng | UI polish and micro-interactions | [Emil Kowalski](https://github.com/emilkowalski/skills) | MIT |
+| animate | Builds an animation the right way | [Emil Kowalski](https://github.com/emilkowalski/skills) | MIT |
+| animation-performance | Keeps motion smooth | [Emil Kowalski](https://github.com/emilkowalski/skills) | MIT |
+| break-ui | Stress-tests UI with worst-case data | [Emil Kowalski](https://github.com/emilkowalski/skills) | MIT |
+| react-best-practices | React and Next.js performance rules | [Vercel Labs](https://github.com/vercel-labs/agent-skills) | MIT |
+| web-design-guidelines | Interface guideline review | [Vercel Labs](https://github.com/vercel-labs/agent-skills) | MIT |
+
+Bundled skills are copies of their authors' work, with versions listed in
+[CREDITS.md](CREDITS.md). `impeccable` downloads its own helper program from
+its GitHub releases the first time it runs.
 
 ---
 
@@ -107,7 +132,7 @@ Each tool is a hero with one job. They don't all fight every battle.
 | `LK` Loki | Magic UI | Animated landing-page pieces | 3, 4 |
 | `JA` Jarvis | Context7 | Latest library docs | 3, 4 |
 | `TH` Thor | Framer Motion, GSAP, CSS | Motion | 4 |
-| `WK` Wakanda | Apple design | Apple look and Liquid Glass | 2, 5 |
+| `WK` Wakanda | apple-design | Apple look and Liquid Glass | 2, 5 |
 | `CM` Captain Marvel | Three.js, React Three Fiber, GLSL, TSL | 3D, particles, shaders | 4 |
 | `RO` Rocket | Spline | 3D scenes | assets |
 | `GR` Groot | Unicorn Studio | WebGL effects | assets |
@@ -120,33 +145,22 @@ Each tool is a hero with one job. They don't all fight every battle.
 
 ---
 
-## What needs a sign-in
+## Connectors
 
-The skill works with **no accounts at all**. Tools marked **sign-in** add
-more when connected; the agent asks before using them.
+MCP servers are **not bundled**, and the workflow runs without any of them.
+When a task clearly needs one, the agent asks you and gives the link.
 
-| Needs | Tools |
-|---|---|
-| **None** | shadcn/ui, HyperUI, Magic UI, Framer Motion, GSAP, Three.js, React Three Fiber, LottieFiles (playback), Poly Haven, ambientCG |
-| **Install** (a skill) | design-taste-frontend, apple-design, emil-design-eng, impeccable, break-ui, react-best-practices |
-| **Connect** (a server, no account) | Awwwards, Scrapling, Context7, browser tool, Three.js MCP |
-| **Sign-in** (your account) | AnimatedWebs (component code needs a paid plan), Figma, Spline (daily call limit), Unicorn Studio |
-
----
-
-## Missing a tool?
-
-When a task needs a skill or MCP server you don't have, the agent asks you
-first and gives its link and how to add it. Nothing is installed without your
-yes. The full list of locations is in the skill under *Getting a missing tool*.
-
----
-
-## Bundled skills
-
-The plugin includes design-taste-frontend, impeccable, apple-design,
-emil-design-eng, animate, animation-performance, break-ui,
-react-best-practices and web-design-guidelines. Authors and licences are in [CREDITS.md](CREDITS.md).
+| Connector | Adds | Account |
+|---|---|---|
+| [Awwwards](https://github.com/INSANE0777/Awwwards-mcp) | Award-winning references | none |
+| [Scrapling](https://github.com/D4Vinci/Scrapling) | Reading and screenshotting sites | none |
+| [Context7](https://github.com/upstash/context7) | Current library docs | none to start |
+| [Playwright](https://github.com/microsoft/playwright-mcp) | Browser checks | none |
+| [Chrome DevTools](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Speed checks | none |
+| [Three.js](https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/threejs-server) | 3D scene previews | none |
+| [Figma](https://developers.figma.com/docs/figma-mcp-server/) | Your designs as code | sign-in |
+| [AnimatedWebs](https://animatedwebs.com) | Animated heroes and components | sign-in; some code is paid |
+| [Spline](https://docs.spline.design/generate/spline-mcp-server) | 3D scene editing | sign-in; daily limit |
 
 ---
 
@@ -160,6 +174,7 @@ react-best-practices and web-design-guidelines. Authors and licences are in [CRE
 | **Assets** | Free 3D, WebGL effects, animated illustrations and CC0 textures, with licence notes |
 | **App screens** | How to lay out a file page and a calm home screen, with the mistakes to check for |
 | **Gradients** | Video export, live coded gradients, ready WebGL gradients and plain CSS |
+| **SaaS track** | Free, open-source pages and a demo-ready plan |
 
 ---
 
@@ -167,10 +182,12 @@ react-best-practices and web-design-guidelines. Authors and licences are in [CRE
 
 Issues and pull requests are welcome. When adding a tool, include its job,
 what it needs (none, install, connect or sign-in) and a fallback, so the
-skill keeps working for everyone.
+skill keeps working for everyone. When adding a skill, check its licence
+allows redistribution and add it to [CREDITS.md](CREDITS.md).
 
 See [Releases](https://github.com/GuptaOum/oum-design-skill/releases) for the changelog.
 
 ## License
 
-[MIT](LICENSE) © GuptaOum
+The workflow skill and repository are [MIT](LICENSE) © GuptaOum. Bundled
+skills keep their own licences, included in each skill's folder.
