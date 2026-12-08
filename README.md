@@ -142,6 +142,14 @@ yes. The full list of locations is in the skill under *Getting a missing tool*.
 
 ---
 
+## Bundled skills
+
+The plugin includes design-taste-frontend, impeccable, apple-design,
+emil-design-eng, animate, animation-performance, break-ui,
+react-best-practices and web-design-guidelines. Authors and licences are in [CREDITS.md](CREDITS.md).
+
+---
+
 ## Built-in guides
 
 | Guide | Covers |

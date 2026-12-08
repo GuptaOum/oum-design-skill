@@ -254,7 +254,8 @@ https://www.unicorn.studio and shares the embed code.
 
 ### Skills
 
-Add with `npx skills add <repo> --skill <name>`, or copy the skill's folder
+All of these ship **inside this plugin**, so use them directly. Only if this
+skill was installed without the plugin: add with `npx skills add <repo> --skill <name>`, or copy the skill's folder
 from the repository into the agent's skills directory.
 
 | Skill | Repository | Name |
