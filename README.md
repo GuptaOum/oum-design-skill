@@ -45,7 +45,6 @@ This skill gives them a design team's discipline instead:
 |---|---|
 | **Plugin marketplace** | `/plugin install oum-design-skill --marketplace GuptaOum/oum-design-skill` |
 | **Plugin zip** | Download `oum-design-plugin-*.zip` from [Releases](https://github.com/GuptaOum/oum-design-skill/releases/latest) and upload it as a plugin |
-| **Skill zip** | Download `oum-design-skill-*.zip` from [Releases](https://github.com/GuptaOum/oum-design-skill/releases/latest) and upload it as a skill |
 | **Manual** | Copy `skills/oum-desing-skill/SKILL.md` into your agent's skills directory |
 
 ---
@@ -102,7 +101,7 @@ Each tool is a hero with one job. They don't all fight every battle.
 | `SW` Scarlet Witch | AnimatedWebs | Cinematic heroes and backgrounds | 1, 3 |
 | `SM` Spider-Man | Scrapling | Screenshots of reference sites | 1 |
 | `VI` Vision | Figma | Figma designs to code | 0 |
-| `IM` Iron Man | Frontend and React skills | Builds the page | 3 |
+| `IM` Iron Man | react-best-practices | Builds the page | 3 |
 | `FA` Falcon | shadcn/ui | Buttons, forms, menus, dialogs | 3 |
 | `AM` Ant-Man | HyperUI | Page sections to copy | 3 |
 | `LK` Loki | Magic UI | Animated landing-page pieces | 3, 4 |
@@ -129,9 +128,17 @@ more when connected; the agent asks before using them.
 | Needs | Tools |
 |---|---|
 | **None** | shadcn/ui, HyperUI, Magic UI, Framer Motion, GSAP, Three.js, React Three Fiber, LottieFiles (playback), Poly Haven, ambientCG |
-| **Install** (a skill) | design-taste-frontend, apple-design, emil-design-eng, impeccable, break-ui, frontend and React skills |
+| **Install** (a skill) | design-taste-frontend, apple-design, emil-design-eng, impeccable, break-ui, react-best-practices |
 | **Connect** (a server, no account) | Awwwards, Scrapling, Context7, browser tool, Three.js MCP |
 | **Sign-in** (your account) | AnimatedWebs (component code needs a paid plan), Figma, Spline (daily call limit), Unicorn Studio |
+
+---
+
+## Missing a tool?
+
+When a task needs a skill or MCP server you don't have, the agent asks you
+first and gives its link and how to add it. Nothing is installed without your
+yes. The full list of locations is in the skill under *Getting a missing tool*.
 
 ---
 

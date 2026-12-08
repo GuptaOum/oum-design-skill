@@ -30,6 +30,7 @@ the final look-and-fix.
    <fallback>?"* Mention only the tools that matter for this request (at
    most three), never block on the answer if the user says continue, and
    don't ask again for the same tool in the same task.
+   Give its location from "Getting a missing tool".
 4. **Finish with step 7 (Verify).** Code that compiles is not a page that
    looks right.
 
@@ -201,7 +202,7 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 | Vision | 0 | Figma MCP | Turns the user's Figma design into code | **sign-in** | Ask for screenshots of the design |
 | Nick Fury | 2 | `design-taste-frontend` skill | Commits to one non-generic direction | install | Follow step 2 above |
 | Wakanda | 2, 5 | `apple-design` skill | Apple-style restraint and Liquid Glass | install | Follow the Apple guide below |
-| Iron Man | 3 | Frontend and React skills | Clean, fast component code | install | Follow the project's own conventions |
+| Iron Man | 3 | `react-best-practices` skill | Clean, fast component code | install | Follow the project's own conventions |
 | Falcon | 3 | **shadcn/ui** (React + Tailwind; `npx shadcn@latest add button` copies the component code into the project) | The one general component library: buttons, forms, dialogs, menus, tabs, cards | none (npm) | Not React but uses Tailwind (plain HTML, Vue, Svelte…) → **daisyUI**, the same kind of ready components as a Tailwind plugin (`@plugin "daisyui";`); no Tailwind → build simple accessible components by hand |
 | Ant-Man | 3 | **HyperUI** (plain HTML + Tailwind v4; add `.md` to any hyperui.dev component page to read its code, index at `hyperui.dev/llms.txt`) | Whole page sections to copy: headers, features, pricing, FAQs, footers, app shells | none | Build the section with Falcon's components |
 | Loki | 3, 4 | **Magic UI** (React + Tailwind, installs like shadcn/ui: `npx shadcn@latest add @magicui/bento-grid`) | Ready animated pieces for landing pages: text effects, marquees, bento grids, moving backgrounds | none (npm) | Build the effect with the motion guide |
@@ -216,6 +217,57 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 | Captain America | 6 | `impeccable` skill | Design critique and fixes | install | Follow step 6 above |
 | Hawkeye | 7 | Browser tool (built-in pane, browser extension or Playwright) | Screenshots, console errors, responsive checks | connect | Ask the user to check and share screenshots |
 | Hulk | 7 | `break-ui` skill | Stress-tests long text, empty states, odd sizes | install | Follow step 7 above |
+
+## Getting a missing tool
+
+When a task **clearly needs** a skill or MCP server that isn't available,
+ask the user to add it, giving its location from the tables below:
+
+> "This needs **<tool>** (<what it adds for this task>). Get it here:
+> <link>. To add it: <how>. Add it, or should I continue with <fallback>?"
+
+Rules: ask only for what this task needs, once per tool; **never install,
+connect or sign in without the user's yes**; if they say continue, use the
+fallback. These are third-party projects: tell the user to look over the
+source before installing. If a link fails, search the tool's official docs
+and don't guess a replacement address.
+
+### MCP servers (tools)
+
+"Remote" means: add the URL as a remote (HTTP) MCP server in the agent's MCP
+settings. "Local" means: install it, then register the command.
+
+| Tool | Location | How to add | Account |
+|---|---|---|---|
+| Awwwards | https://github.com/INSANE0777/Awwwards-mcp (docs: https://awwwards-mcp.vercel.app) | Local: `npm i -g awwwards-mcp`, command `awwwards-mcp` | none |
+| Scrapling | https://github.com/D4Vinci/Scrapling (docs: https://scrapling.readthedocs.io/en/latest/ai/mcp-server/) | Local: `pip install "scrapling[ai]"`, `scrapling install`, command `scrapling mcp` | none |
+| Context7 | https://github.com/upstash/context7 | Remote: `https://mcp.context7.com/mcp` | none to start |
+| Playwright (browser) | https://github.com/microsoft/playwright-mcp | Local: command `npx @playwright/mcp@latest` | none |
+| Chrome DevTools (speed checks) | https://github.com/ChromeDevTools/chrome-devtools-mcp | Local: command `npx chrome-devtools-mcp@latest` | none |
+| Three.js | https://github.com/modelcontextprotocol/ext-apps/tree/main/examples/threejs-server | Local: run from source, see its README | none |
+| Figma | https://developers.figma.com/docs/figma-mcp-server/ | Remote: `https://mcp.figma.com/mcp` | sign-in |
+| AnimatedWebs | https://animatedwebs.com | Remote: `https://mcp.animatedwebs.com` | sign-in; some code needs a paid plan |
+| Spline | https://docs.spline.design/generate/spline-mcp-server | Remote: `https://mcp.spline.design/mcp` | sign-in; daily call limit |
+
+Unicorn Studio has no MCP server: the user designs the effect at
+https://www.unicorn.studio and shares the embed code.
+
+### Skills
+
+Add with `npx skills add <repo> --skill <name>`, or copy the skill's folder
+from the repository into the agent's skills directory.
+
+| Skill | Repository | Name |
+|---|---|---|
+| design-taste-frontend | https://github.com/Leonxlnx/taste-skill | `design-taste-frontend` |
+| impeccable | https://github.com/pbakaus/impeccable | `impeccable` |
+| apple-design | https://github.com/emilkowalski/skills | `apple-design` |
+| emil-design-eng | https://github.com/emilkowalski/skills | `emil-design-eng` |
+| animate | https://github.com/emilkowalski/skills | `animate` |
+| animation-performance | https://github.com/emilkowalski/skills | `animation-performance` |
+| break-ui | https://github.com/emilkowalski/skills | `break-ui` |
+| react-best-practices | https://github.com/vercel-labs/agent-skills | `react-best-practices` |
+| web-design-guidelines | https://github.com/vercel-labs/agent-skills | `web-design-guidelines` |
 
 ## SaaS track: fast app prototypes (hackathons, MVPs)
 
