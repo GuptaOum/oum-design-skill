@@ -153,6 +153,40 @@ phone widths (and dark mode if supported), check the console for errors,
 stress it with long text, empty states and narrow screens. Fix and repeat
 until it holds up, then show the user the screenshots.
 
+### Before you ship (part of step 7, for any public page)
+
+Check each line on the built page, fix what fails, and report anything you
+couldn't check.
+
+**Speed**
+- [ ] Aim for Core Web Vitals "good": LCP ≤ 2.5 s, INP ≤ 200 ms, CLS ≤ 0.1
+      (measure on a production build, phone profile, e.g. Lighthouse).
+- [ ] Images in WebP/AVIF at display size with width and height set; lazy-load
+      below the fold, never the hero.
+- [ ] Video compressed, muted, with a poster; not loaded until needed.
+- [ ] Heavy libraries (3D, embeds) loaded only where used.
+
+**Search and sharing**
+- [ ] A unique title and description per page; one `h1`; headings in order.
+- [ ] Social preview: Open Graph and Twitter tags with a 1200×630 image.
+- [ ] Favicon and app icon; `lang` on `html`; canonical URL.
+- [ ] `sitemap.xml` and `robots.txt`; nothing public blocked by `noindex`.
+
+**Accessibility**
+- [ ] Everything works with the keyboard alone, focus is visible and in a
+      sensible order, and menus and dialogs close with Esc.
+- [ ] Meaningful alt text (empty for decoration); form fields have labels;
+      buttons say what they do.
+- [ ] Contrast: body text ≥ 4.5:1, large text and controls ≥ 3:1.
+- [ ] Usable at 200% zoom and 320px width; motion respects
+      `prefers-reduced-motion`.
+
+**Words**
+- [ ] The first screen says what this is, for whom, and what to do next.
+- [ ] Concrete facts over vague claims; no lorem ipsum or placeholder text.
+- [ ] No invented numbers, quotes, logos or reviews; confirm real ones with
+      the user.
+
 ## Toolbox
 
 **Needs:** `none` works immediately · `install` add a package or skill ·

@@ -85,6 +85,9 @@ Briefing → Research → Direction → Build → Motion → Polish → Review �
 | 6 · Review | Hierarchy, spacing, contrast, copy, responsiveness |
 | 7 · Verify | Screenshots on desktop and phone, console errors, stress tests |
 
+Public pages also get a **Before you ship** checklist: speed (Core Web Vitals),
+search and social previews, accessibility, and the words on the page.
+
 ---
 
 ## The team
