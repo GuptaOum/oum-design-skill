@@ -44,7 +44,8 @@ This skill gives them a design team's discipline instead:
 | Method | How |
 |---|---|
 | **Plugin marketplace** | `/plugin install oum-design-skill --marketplace GuptaOum/oum-design-skill` |
-| **Zip upload** | Download the latest zip from [Releases](https://github.com/GuptaOum/oum-design-skill/releases) and upload it to your agent's skills |
+| **Plugin zip** | Download `oum-design-plugin-*.zip` from [Releases](https://github.com/GuptaOum/oum-design-skill/releases/latest) and upload it as a plugin |
+| **Skill zip** | Download `oum-design-skill-*.zip` from [Releases](https://github.com/GuptaOum/oum-design-skill/releases/latest) and upload it as a skill |
 | **Manual** | Copy `skills/oum-desing-skill/SKILL.md` into your agent's skills directory |
 
 ---
