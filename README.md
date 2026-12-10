@@ -8,6 +8,29 @@ picks the right ones for your job.
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#credits-and-licence)
 ![Skills](https://img.shields.io/badge/skills-54-informational)
 
+## New here? Two steps
+
+**1. Install once.** Run this in your coding agent, or download the zip from the
+[latest release](https://github.com/GuptaOum/oum-design-skill/releases/latest)
+and upload it in your AI app's plugins section:
+
+```
+/plugin install oum-design-skill --marketplace GuptaOum/oum-design-skill
+```
+
+**2. Say "oum design" and describe what you want, in plain words:**
+
+- "oum design, make a website for my bakery"
+- "oum design, my app's home screen looks confusing"
+- "oum design, I need slides for my college pitch"
+
+That's all. You don't need to learn or choose any of the other skills:
+`oum-design` works out what you're building and loads what it needs.
+
+**It may ask you something.** A question about your project, or *"should I add
+this tool?"* You can always answer **"no, continue"**. Read any request to run
+or install something before you say yes.
+
 ## Install
 
 ```
