@@ -21,13 +21,19 @@ remove those copies so they don't appear twice.
 
 ## Use it
 
-Just ask, or say **"assemble"** or **"oum design"**.
+Say **"oum design"**, or run `/oum-design-skill:oum-design`. It works out what
+you're building from your words and your project folder, says what it
+understood, and asks one question only if it can't tell.
 
-- "Design a landing page for my startup"
-- "My site looks generic, fix it"
-- "Make it feel like Apple"
-- "Add a particle hero"
-- "Build a SaaS prototype for our hackathon"
+| You're building | It follows |
+|---|---|
+| A website or landing page | The full design workflow |
+| A web app, dashboard or MVP | SaaS track and app screen patterns |
+| 3D or WebGL for the web | 3D and shader guide |
+| An iOS app | Apple's interface guidelines |
+| An Android app | Material Design 3 |
+| A presentation | Storyline and slide rules |
+| Nothing new, just a review | Critique only, no changes |
 
 ## How it works
 

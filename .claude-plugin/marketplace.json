@@ -1,13 +1,13 @@
 {
   "name": "oum-design",
   "owner": { "name": "GuptaOum", "url": "https://github.com/GuptaOum" },
-  "metadata": { "description": "Oum's design workflow skills", "version": "2.0.0" },
+  "metadata": { "description": "Oum's design workflow skills", "version": "2.1.0" },
   "plugins": [
     {
       "name": "oum-design-skill",
       "source": "./",
       "description": "Design Avengers: an end-to-end web design workflow with motion, WebGL and free asset guides.",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "category": "design"
     }
   ]

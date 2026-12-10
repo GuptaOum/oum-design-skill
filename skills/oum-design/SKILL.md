@@ -1,15 +1,58 @@
 ---
-name: oum-desing-skill
-description: Oum's "Design Avengers" — an end-to-end workflow for designing and building a polished web page (landing page, home page, portfolio, event or product page, hero section) or a fast SaaS app prototype (dashboard, file manager, auth, onboarding, settings, pricing — e.g. for a hackathon MVP) in the right order — research, direction, build, motion, polish, review, verify — calling only the tools the request needs, with a fallback for every tool and only free, open-source sources for the SaaS track. Use it whenever the user wants to design, build, redesign or restyle a public web page or a SaaS/app UI prototype, asks to make one look premium, award-level or less generic, asks for motion, 3D, WebGL, gradients or an Apple-style look, wants to fast-track a hackathon or MVP frontend, or says "assemble", "design avengers" or "oum design".
+name: oum-design
+description: Oum's "Design Avengers" — one design skill for any interface project. It first works out what the user needs, then follows the right path — website or landing page, web app, dashboard or SaaS prototype, 3D or WebGL web, iOS app UI, Android app UI, cross-platform mobile, presentation or slide deck, or a design review. Use it whenever the user says "oum design", "assemble" or "design avengers", or asks to design, build, redesign, restyle, polish or review any screen, app, page or deck.
 ---
 
 # Oum's Design Avengers
 
-A good page comes from a sequence: know what great looks like, commit to one
+A good design comes from a sequence: know what great looks like, commit to one
 direction, build it cleanly, add motion with restraint, then look at it in a
 real browser and fix what's wrong. Each hero below owns one job. You are the
 team leader: call only the heroes the request needs, in order, and never skip
 the final look-and-fix.
+
+## Start here: figure out what the user needs
+
+Do this first, every time, including when the skill is called with no other
+words. Don't ask the user what you can find out yourself.
+
+**1. Look for clues**, in this order: their words and attached images or
+links, then the project folder.
+
+| In the project | It's probably |
+|---|---|
+| `package.json` with next, react, vue, svelte or astro; `.html` files | Website or web app |
+| `three`, `@react-three/fiber`, `.glb`, `.gltf` or shader files | 3D web |
+| `.xcodeproj`, `Package.swift`, `.swift` UI files | iOS app |
+| `AndroidManifest.xml`, `build.gradle` with Android, Compose `.kt` files | Android app |
+| `app.json` with expo, `react-native`, or `pubspec.yaml` | Cross-platform mobile |
+| `.pptx`, `.key`, slide markdown, reveal.js | Presentation |
+
+**2. Pick the path.**
+
+| Path | Signals | Follow | Bundled skills to load |
+|---|---|---|---|
+| **Website** | landing, portfolio, event, product page, hero | Steps 0–7 | design-taste-frontend, impeccable |
+| **Web app / SaaS** | dashboard, admin, files, MVP, hackathon | SaaS track, App screen patterns | frontend, ui-states, tabler-ui |
+| **3D web** | 3D, particles, shaders, WebGL | 3D guide, steps 1, 4, 7 | animation-performance |
+| **iOS** | iPhone, iPad, SwiftUI | iOS guide | ios-screens, apple-design, write-swift, impeccable |
+| **Android** | Android, Material, Compose | Android guide | impeccable, interaction-design |
+| **Cross-platform** | React Native, Expo, Flutter | iOS and Android guides, one per platform | animate-expo, impeccable |
+| **Presentation** | slides, deck, pitch | Presentation guide | ux-writing, design-elevation |
+| **Review only** | "review", "what's wrong", "audit" | Step 6, then report; change nothing | impeccable, design-critique, accessibility-audit |
+
+**3. Say what you understood**, in one line, then carry on:
+*"This looks like an iOS app (SwiftUI project): I'll polish the screens
+following iOS conventions and check them in the simulator."*
+
+**4. Ask only if it's still unclear** and the answer changes the work. Ask
+**one** question with your best guess first. If the skill was called with
+nothing at all and the folder gives no clue, ask: *"What are we designing:
+a website, an app (web, iOS or Android), 3D, or a presentation?"*
+
+The web steps, chooser and routing below apply to web paths. The other paths
+use their own guide, plus the same sequence: brief, one direction, build,
+polish, review, verify on the real target.
 
 ## How to use this skill
 
@@ -528,6 +571,47 @@ before shipping commercially.
 **Not used:** `vercel/nextjs-subscription-payments` and `pocketbase/pocketbase` (archived
 on GitHub when checked), Refero and Figma Community (free access could not
 be verified).
+
+## iOS guide
+
+Follow Apple's Human Interface Guidelines and check current docs.
+
+- Structure: tab bar for top-level areas, navigation stack for depth, sheets
+  for focused tasks; large titles where they help.
+- Touch targets at least 44×44 pt; respect safe areas and the home indicator.
+- System fonts with **Dynamic Type**, system colours, SF Symbols, light and
+  dark mode.
+- Keep standard gestures (swipe back); motion should be interruptible.
+- Verify in the simulator on a small and a large iPhone, largest text size,
+  dark mode, and with VoiceOver labels.
+
+## Android guide
+
+Follow Material Design 3 and check current docs.
+
+- Structure: bottom navigation bar (3–5 destinations) on phones, navigation
+  rail or drawer on larger screens; top app bar; one floating action button
+  only for the main action.
+- Theme with colour roles (primary, surface, on-surface…), dynamic colour
+  where it suits the brand, the Material type scale, an 8 dp spacing grid.
+- Touch targets at least 48×48 dp; draw edge to edge and handle system bar
+  and keyboard insets; support the back gesture.
+- In Jetpack Compose use `MaterialTheme` and Material 3 components rather
+  than hand-drawn ones; don't copy iOS patterns.
+- Verify in an emulator at two screen sizes, large font scale, dark theme and
+  with TalkBack labels.
+
+## Presentation guide
+
+- Ask who is in the room, how long, and the one thing they should decide.
+- Write the storyline before any slide: problem → what you do → proof → plan →
+  ask. One idea per slide; each headline is a full claim, not a topic.
+- Few words, large type (nothing under 24 pt), one grid, two fonts at most,
+  one accent colour, real images and honest charts with labelled axes.
+- Build in what the user needs: `.pptx` (python-pptx), web slides (reveal.js)
+  or Figma / Canva if connected.
+- Verify by rendering every slide and viewing it small: if the headlines alone
+  don't tell the story, rewrite them. Never invent numbers, customers or logos.
 
 ## Motion guide: pick one tool per effect
 
