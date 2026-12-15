@@ -249,7 +249,7 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 | Falcon | 3 | **shadcn/ui** (React + Tailwind; `npx shadcn@latest add button` copies the component code into the project) | The one general component library: buttons, forms, dialogs, menus, tabs, cards | none (npm) | Not React but uses Tailwind (plain HTML, Vue, Svelte…) → **daisyUI**, the same kind of ready components as a Tailwind plugin (`@plugin "daisyui";`); no Tailwind → build simple accessible components by hand |
 | Ant-Man | 3 | **HyperUI** (plain HTML + Tailwind v4; add `.md` to any hyperui.dev component page to read its code, index at `hyperui.dev/llms.txt`) | Whole page sections to copy: headers, features, pricing, FAQs, footers, app shells | none | Build the section with Falcon's components |
 | Loki | 3, 4 | **Magic UI** (React + Tailwind, installs like shadcn/ui: `npx shadcn@latest add @magicui/bento-grid`) | Ready animated pieces for landing pages: text effects, marquees, bento grids, moving backgrounds | none (npm) | Build the effect with the motion guide |
-| Gamora | 3, 4 | **React Bits** (`reactbits.dev`; copies the source into the project: `npx shadcn@latest add @react-bits/BlurText-TS-TW`; the suffix picks language and style, and a `-CSS` variant is plain CSS, so check the component page for the one you need) | Single animated pieces: text effects (split, blur, scramble), cursor effects, shader and particle backgrounds, animated cards | none (npm) | Build the effect with the motion guide |
+| Gamora | 3, 4 | **React Bits** (`reactbits.dev`): a free copy-in component library plus a registry the shadcn MCP server can search. Not a skill. See "React Bits" below | 220+ single animated pieces: text effects, cursor effects, shader and particle backgrounds, animated cards, micro-interactions | none (shadcn CLI); MCP: connect, no account | Build the effect with the motion guide |
 | Jarvis | 3, 4 | Context7 MCP | Current official docs for any library | connect | Read the library's official docs site |
 | Thor | 4 | `animate` skill + Framer Motion / GSAP / CSS | Purposeful motion at 60 fps | install / none | Use the motion guide below |
 | Captain Marvel | 4 | Three.js, React Three Fiber, GLSL, TSL; Three.js MCP | 3D, particles, shaders, GPU physics | none (npm); MCP: connect | Use the 3D guide below |
@@ -261,6 +261,39 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 | Captain America | 6 | `impeccable` skill | Design critique and fixes | install | Follow step 6 above |
 | Hawkeye | 7 | Browser tool (built-in pane, browser extension or Playwright) | Screenshots, console errors, responsive checks | connect | Ask the user to check and share screenshots |
 | Hulk | 7 | `break-ui` skill | Stress-tests long text, empty states, odd sizes | install | Follow step 7 above |
+
+### React Bits (Gamora) in detail
+
+What it is: a **component library you copy in**, not a skill and not an
+installed package. About 220 free components in five groups: text animations,
+animations (cursor, hover, borders), components (cards, navigation, galleries),
+micro (buttons, toggles) and backgrounds (gradients, particles, shaders).
+Every component comes in four flavours, `JS` or `TS` and `CSS` or `TW`
+(Tailwind). **Pick a `CSS` flavour when the project has no Tailwind.**
+
+- **Install:** `npx shadcn@latest add @react-bits/SplitText-TS-CSS` (the
+  registry must be in `components.json`), or the full URL form
+  `npx shadcn@latest add https://reactbits.dev/r/SplitText-TS-CSS`, or
+  `npx jsrepo@latest add https://reactbits.dev/r/SplitText-TS-CSS`. Names are
+  PascalCase; the index of every component is `reactbits.dev/llms.txt`.
+- **MCP (connect, no account):** React Bits has no server of its own. Add
+  `"registries": { "@react-bits": "https://reactbits.dev/r/{name}.json" }` to
+  `components.json`, then connect the **shadcn MCP server**
+  (`npx shadcn@latest mcp init --client <client>`) so the agent can search and
+  add components.
+- **Free tools in the browser (no install, `reactbits.dev/tools`):** Background
+  Studio (tune a background, export code, image or loop video), Center Stage
+  (product shots from screenshots), Shape Magic (logo marks), Texture Lab
+  (photo and video effects), Sound Lab (interface sounds). Exports can go in
+  commercial work but can't be resold as packs.
+- **Dependencies vary:** many use `gsap`, `motion`, `three` or `ogl`. Check a
+  component's imports and install only those; skip it if the project would need
+  a library it doesn't have for one small effect.
+- **Other frameworks:** official ports exist: Vue Bits, Svelte Bits, Solid Bits.
+- **Pro is separate and paid** (`pro.reactbits.dev`: page blocks, app UI,
+  templates, and an Agent Kit of design-direction skills). Never suggest a Pro
+  install command without a licence, and don't guess Pro item names. Two Pro
+  items are free: the Portfolio template and the **Terminal Dark** skill.
 
 ## Bundled skills: which one for which job
 
@@ -560,7 +593,7 @@ before shipping commercially.
 | Sonner, cmdk (`dip/cmdk`) | Toasts; ⌘K command palette | MIT, MIT | Active |
 | HyperUI (`markmead/hyperui`) | Copy-paste Tailwind sections and app parts | MIT | Active (checked 2026-12-07) |
 | Magic UI (`magicuidesign/magicui`) | Animated landing-page components | MIT | Active (checked 2026-12-07); its Pro templates are paid, don't need them |
-| React Bits (`DavidHDev/react-bits`) | Animated text, cursor, background and card components | MIT + Commons Clause (free for personal and commercial use per its README; read the repo's `LICENSE.md`, since forks say plain MIT) | Active; checked 2026-12-16 from search results only; React Bits Pro is a separate paid library, don't need it |
+| React Bits (`DavidHDev/react-bits`) | Animated text, cursor, background and card components | MIT + Commons Clause: use in any app or site, paid ones included; don't sell or redistribute the components themselves (GitHub lists the licence as "Other", so read `LICENSE.md`) | Active (checked 2026-12-16: not archived, pushed 2026-12-15, about 54k stars); React Bits Pro is a separate paid library, don't need it |
 | Lucide | Icons | ISC | Active |
 | Geist (`@fontsource-variable/geist`) | Clean app font, self-hosted | OFL-1.1 | v5.3.1 checked 2026-12-07 |
 | Faker (`@faker-js/faker`) | Realistic seeded fake data | MIT | Active |
