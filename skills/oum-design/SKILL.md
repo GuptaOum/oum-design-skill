@@ -27,6 +27,7 @@ links, then the project folder.
 | `AndroidManifest.xml`, `build.gradle` with Android, Compose `.kt` files | Android app |
 | `app.json` with expo, `react-native`, or `pubspec.yaml` | Cross-platform mobile |
 | `.pptx`, `.key`, slide markdown, reveal.js | Presentation |
+| `remotion` in `package.json`, `remotion.config.ts`, or a request for an MP4 | Video / motion graphics |
 
 **2. Pick the path.**
 
@@ -39,6 +40,7 @@ links, then the project folder.
 | **Android** | Android, Material, Compose | Android guide | impeccable, interaction-design |
 | **Cross-platform** | React Native, Expo, Flutter | iOS and Android guides, one per platform | animate-expo, impeccable |
 | **Presentation** | slides, deck, pitch | Presentation guide | ux-writing, design-elevation |
+| **Video / motion graphics** | title card, promo, launch video, explainer, reel, social cut, MP4 | Video guide | motion-reel, choreograph; Remotion's own skills, installed in the project |
 | **Review only** | "review", "what's wrong", "audit" | Step 6, then report; change nothing | impeccable, design-critique, accessibility-audit |
 
 **3. Say what you understood**, in one line, then carry on:
@@ -153,6 +155,7 @@ Magic UI and 3D."*
 | "Make it look like Apple" / Liquid Glass | 2 with the Apple guide, 5, 6, 7 |
 | Art, 3D models, textures, animated illustrations | Asset guide, then 3, 7 |
 | A custom animated gradient | Gradient guide, then 3, 7 |
+| A video: title card, promo, explainer, motion graphics, social cut | **Video guide**, then 7 (look at rendered frames) |
 | A SaaS app, dashboard, admin panel or hackathon MVP prototype | **SaaS track** below (S0 → S6), then 5, 6, 7. Skip cinematic motion and 3D unless asked |
 | One app screen: "the files page is messy", "the dashboard is too technical" | 0, S3, **App screen patterns**, 5, 6, 7 |
 
@@ -261,6 +264,7 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 | Captain America | 6 | `impeccable` skill | Design critique and fixes | install | Follow step 6 above |
 | Hawkeye | 7 | Browser tool (built-in pane, browser extension or Playwright) | Screenshots, console errors, responsive checks | connect | Ask the user to check and share screenshots |
 | Hulk | 7 | `break-ui` skill | Stress-tests long text, empty states, odd sizes | install | Follow step 7 above |
+| Quicksilver | video | **Remotion** (`remotion.dev`): a React framework that renders video from code, with a live preview called Studio. Its own agent skills install into the project. See the Video guide | Motion graphics and videos as MP4: title cards, promos, explainers, captions, data and map animations | none (npm, Node 20.19+ or 22.13+); free for individuals and teams up to 3, otherwise a paid licence | Use `motion-reel` (canvas film, no React) |
 
 ### React Bits (Gamora) in detail
 
@@ -593,6 +597,7 @@ before shipping commercially.
 | Sonner, cmdk (`dip/cmdk`) | Toasts; ⌘K command palette | MIT, MIT | Active |
 | HyperUI (`markmead/hyperui`) | Copy-paste Tailwind sections and app parts | MIT | Active (checked 2026-12-07) |
 | Magic UI (`magicuidesign/magicui`) | Animated landing-page components | MIT | Active (checked 2026-12-07); its Pro templates are paid, don't need them |
+| Remotion (`remotion-dev/remotion`) | Videos and motion graphics from React code | Free for individuals and organizations of up to 3 people, paid above that (per Remotion's licence skill; read `remotion.dev/docs/license`) | Active (v4.0.550 tested 2026-12-16: scaffold, Studio and MP4 render all worked) |
 | React Bits (`DavidHDev/react-bits`) | Animated text, cursor, background and card components | MIT + Commons Clause: use in any app or site, paid ones included; don't sell or redistribute the components themselves (GitHub lists the licence as "Other", so read `LICENSE.md`) | Active (checked 2026-12-16: not archived, pushed 2026-12-15, about 54k stars); React Bits Pro is a separate paid library, don't need it |
 | Lucide | Icons | ISC | Active |
 | Geist (`@fontsource-variable/geist`) | Clean app font, self-hosted | OFL-1.1 | v5.3.1 checked 2026-12-07 |
@@ -647,6 +652,57 @@ Follow Material Design 3 and check current docs.
   or Figma / Canva if connected.
 - Verify by rendering every slide and viewing it small: if the headlines alone
   don't tell the story, rewrite them. Never invent numbers, customers or logos.
+
+## Video guide: motion graphics
+
+Two tools make a video from code. Pick one and say why.
+
+| The video is… | Use |
+|---|---|
+| React-based, edited in a live preview, built from the project's own fonts and components, or one that will be re-rendered with new text | **Remotion** (below) |
+| A product reel or showreel with a synthesized score and sound effects, a lyric video, or a quick one-off with no React project | `motion-reel` skill (canvas film, needs ffmpeg, Playwright and `uv`) |
+
+**Remotion** is the tool for motion graphics: every frame is a React component
+driven by `useCurrentFrame()`, and `npx remotion render` writes an MP4. It is
+not a skill; the skills below come from Remotion itself.
+
+1. **Check:** Node 20.19+ or 22.13+, npm and Git. Look in the folder first,
+   hidden files included. If it already holds a Remotion project, use it and
+   keep its compositions. If the folder has other work in it (a website, say),
+   make the video project in its own new folder, never inside that project.
+2. **Create:** `npx --yes create-video@latest --yes --blank --skills my-video`
+   scaffolds the blank template and installs Remotion's skills into the project
+   under `.agents/skills/` (`remotion-create`, `remotion-studio`,
+   `remotion-render`, `remotion-markup`, `remotion-interactivity`, and others).
+   If they are missing, run `npx remotion skills add` in the project. They come
+   from `remotion-dev/skills` on GitHub and run with full agent permissions, so
+   read each `SKILL.md` before following it.
+3. **Preview first:** run `npx remotion studio` and keep it running so the user
+   watches every edit. In an in-app browser use `--no-open` and open the printed
+   URL.
+4. **Build:** follow `remotion-create` and `remotion-markup`. Animate only with
+   `useCurrentFrame()` and `interpolate()`; CSS `transition`, CSS `animation` and
+   Tailwind animation classes don't render. Use `translate`, `scale` and
+   `rotate` properties, `Sequence` for scenes, and `fps` from `useVideoConfig()`
+   for seconds. Load fonts with `npx remotion add @remotion/google-fonts`. Give
+   each composition its own `<Composition>` with an inline `defaultProps`
+   object.
+5. **Design the frame, not a webpage:** one thing to notice per scene; keep key
+   text 80 px from the sides and 100 px from the top and bottom at 1080 wide;
+   headline 84 px or larger and supporting text 44 px or larger at 1920 wide.
+   Use the project's own colours and fonts.
+6. **Render and check:** `npx remotion compositions` lists IDs, then
+   `npx remotion render <CompositionId> out/video.mp4`. Always pass the ID.
+   Check real frames with `npx remotion render <Id> out/frames --frames=0,60,120
+   --image-format=png` and view them. Confirm the MP4 exists, with `ffprobe` for
+   size and length. Run `npm run lint`, which also type-checks.
+7. **Licence:** Remotion is free for individuals and organizations of up to 3
+   people. Anyone else needs a paid licence (`remotion.dev/docs/license/pricing`).
+   Tell the user before delivering a commercial video and check, don't assume.
+
+Other Remotion skills load only when the job needs them: captions and subtitles,
+maps and routes, audio visualization, transitions, 3D, Lottie, Elements
+(reusable video components), and `remotion-upgrade` for version changes.
 
 ## Motion guide: pick one tool per effect
 

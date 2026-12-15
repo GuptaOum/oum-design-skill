@@ -56,6 +56,7 @@ understood, and asks one question only if it can't tell.
 | An iOS app | Apple's interface guidelines |
 | An Android app | Material Design 3 |
 | A presentation | Storyline and slide rules |
+| A video or motion graphics | Video guide: Remotion or motion-reel |
 | Nothing new, just a review | Critique only, no changes |
 
 ## How it works
@@ -99,6 +100,7 @@ immersive 3D, data-first).
 | Ant-Man | HyperUI | Page sections |
 | Loki | Magic UI | Animated pieces |
 | Gamora | React Bits | Animated text, cursors, backgrounds |
+| Quicksilver | Remotion | Videos and motion graphics from code |
 | Jarvis | Context7 | Latest library docs |
 | Thor | Framer Motion, GSAP, CSS | Motion |
 | Wakanda | apple-design | Apple look, Liquid Glass |
