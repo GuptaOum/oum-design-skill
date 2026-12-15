@@ -98,6 +98,7 @@ immersive 3D, data-first).
 | Falcon | shadcn/ui | Buttons, forms, menus |
 | Ant-Man | HyperUI | Page sections |
 | Loki | Magic UI | Animated pieces |
+| Gamora | React Bits | Animated text, cursors, backgrounds |
 | Jarvis | Context7 | Latest library docs |
 | Thor | Framer Motion, GSAP, CSS | Motion |
 | Wakanda | apple-design | Apple look, Liquid Glass |
@@ -118,6 +119,7 @@ immersive 3D, data-first).
   [FWA](https://thefwa.com), [One Page Love](https://onepagelove.com)
 - **Build from:** [shadcn blocks](https://ui.shadcn.com/blocks),
   [HyperUI](https://hyperui.dev), [Magic UI](https://magicui.design),
+  [React Bits](https://reactbits.dev),
   [Tremor](https://blocks.tremor.so), [HTML5 UP](https://html5up.net) (credit required)
 
 ## Connectors (optional)

@@ -101,8 +101,8 @@ dots", "too technical") holds for the whole chat.
 |---|---|---|
 | Its own components or a UI library already | That library | A second one |
 | React + Tailwind | shadcn/ui; HyperUI for sections | daisyUI, unless it is already there |
-| Tailwind without React | daisyUI; HyperUI for sections | shadcn/ui, Magic UI |
-| No Tailwind | Its own CSS, components by hand | Tailwind, just to use a library |
+| Tailwind without React | daisyUI; HyperUI for sections | shadcn/ui, Magic UI, React Bits |
+| No Tailwind | Its own CSS, components by hand; React Bits' `-CSS` variants if it is React | Tailwind, just to use a library |
 | Nothing yet | React + Tailwind + shadcn/ui for an app; HTML + Tailwind + HyperUI for a simple page | More tools than the page needs |
 
 Icons and fonts follow the same rule: keep what is there; otherwise Lucide and
@@ -112,9 +112,9 @@ one good font.
 
 | Kind of site | Look for ideas at | Motion | Good extras | Skip |
 |---|---|---|---|---|
-| Landing or product page | Awwwards, the web | Medium | HyperUI, up to two Magic UI effects | Dashboard parts |
+| Landing or product page | Awwwards, the web | Medium | HyperUI, up to two Magic UI or React Bits effects | Dashboard parts |
 | Portfolio, event, creative | Awwwards | High, one big moment | AnimatedWebs, 3D, gradients | Tables, dense layouts |
-| SaaS app, dashboard, admin, files | Mobbin, SaaS Interface | Low: hovers, skeletons | shadcn/ui, Tremor for charts | Awwwards, Magic UI, 3D, video |
+| SaaS app, dashboard, admin, files | Mobbin, SaaS Interface | Low: hovers, skeletons | shadcn/ui, Tremor for charts | Awwwards, Magic UI, React Bits, 3D, video |
 | Shop | Shops in the same trade | Low to medium | HyperUI product and cart sections | Anything that slows the page or hides Buy |
 | Blog, docs, school, government | Clear reading sites | Very low | Good type, search, contents list | Effects, video backgrounds |
 
@@ -249,6 +249,7 @@ to an account before it works. Tell the user before using a `sign-in` tool.
 | Falcon | 3 | **shadcn/ui** (React + Tailwind; `npx shadcn@latest add button` copies the component code into the project) | The one general component library: buttons, forms, dialogs, menus, tabs, cards | none (npm) | Not React but uses Tailwind (plain HTML, Vue, Svelte…) → **daisyUI**, the same kind of ready components as a Tailwind plugin (`@plugin "daisyui";`); no Tailwind → build simple accessible components by hand |
 | Ant-Man | 3 | **HyperUI** (plain HTML + Tailwind v4; add `.md` to any hyperui.dev component page to read its code, index at `hyperui.dev/llms.txt`) | Whole page sections to copy: headers, features, pricing, FAQs, footers, app shells | none | Build the section with Falcon's components |
 | Loki | 3, 4 | **Magic UI** (React + Tailwind, installs like shadcn/ui: `npx shadcn@latest add @magicui/bento-grid`) | Ready animated pieces for landing pages: text effects, marquees, bento grids, moving backgrounds | none (npm) | Build the effect with the motion guide |
+| Gamora | 3, 4 | **React Bits** (`reactbits.dev`; copies the source into the project: `npx shadcn@latest add @react-bits/BlurText-TS-TW`; the suffix picks language and style, and a `-CSS` variant is plain CSS, so check the component page for the one you need) | Single animated pieces: text effects (split, blur, scramble), cursor effects, shader and particle backgrounds, animated cards | none (npm) | Build the effect with the motion guide |
 | Jarvis | 3, 4 | Context7 MCP | Current official docs for any library | connect | Read the library's official docs site |
 | Thor | 4 | `animate` skill + Framer Motion / GSAP / CSS | Purposeful motion at 60 fps | install / none | Use the motion guide below |
 | Captain Marvel | 4 | Three.js, React Three Fiber, GLSL, TSL; Three.js MCP | 3D, particles, shaders, GPU physics | none (npm); MCP: connect | Use the 3D guide below |
@@ -559,6 +560,7 @@ before shipping commercially.
 | Sonner, cmdk (`dip/cmdk`) | Toasts; ⌘K command palette | MIT, MIT | Active |
 | HyperUI (`markmead/hyperui`) | Copy-paste Tailwind sections and app parts | MIT | Active (checked 2026-12-07) |
 | Magic UI (`magicuidesign/magicui`) | Animated landing-page components | MIT | Active (checked 2026-12-07); its Pro templates are paid, don't need them |
+| React Bits (`DavidHDev/react-bits`) | Animated text, cursor, background and card components | MIT + Commons Clause (free for personal and commercial use per its README; read the repo's `LICENSE.md`, since forks say plain MIT) | Active; checked 2026-12-16 from search results only; React Bits Pro is a separate paid library, don't need it |
 | Lucide | Icons | ISC | Active |
 | Geist (`@fontsource-variable/geist`) | Clean app font, self-hosted | OFL-1.1 | v5.3.1 checked 2026-12-07 |
 | Faker (`@faker-js/faker`) | Realistic seeded fake data | MIT | Active |
@@ -715,9 +717,9 @@ sharp at any size and can react to the mouse or scroll.
 
 - Call only the tools the request needs, and name them first.
 - One design direction, never a blend.
-- One component library per project. HyperUI sections and Magic UI effects get
-  the project's own colours, font and spacing. At most two Magic UI effects on
-  a landing page, none on app screens.
+- One component library per project. HyperUI sections, Magic UI and React Bits
+  effects get the project's own colours, font and spacing. At most two
+  Magic UI or React Bits effects in total on a landing page, none on app screens.
 - Check current library docs before writing library code; match the version in `package.json`.
 - Respect `prefers-reduced-motion`; pause video, WebGL and animation off screen.
 - Keep media light: compress video, lazy-load embeds, add poster frames.
