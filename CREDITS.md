@@ -59,6 +59,11 @@ under their own licences (see the `LICENSE` file in each folder).
 | plain-language | [ziazon](https://github.com/ziazon/zizi-skills) | MIT | `b368169` |
 | motion-reel | [Aries-Spring](https://github.com/Aries-Spring/motion-reel) | MIT | `641f20f` |
 
+The motion-graphics directing rules in the Video guide are adapted from the
+YouTube walkthrough "How To Make Motion Graphics" by Rourke
+(https://www.youtube.com/watch?v=cDb-wPq0Iyk). Only the ideas are used; no
+text, assets or skill from that channel are bundled.
+
 impeccable downloads its own helper program from its GitHub releases the
 first time it is run.
 

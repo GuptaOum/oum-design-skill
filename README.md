@@ -56,7 +56,7 @@ understood, and asks one question only if it can't tell.
 | An iOS app | Apple's interface guidelines |
 | An Android app | Material Design 3 |
 | A presentation | Storyline and slide rules |
-| A video or motion graphics | Video guide: Remotion or motion-reel |
+| A video or motion graphics | Video guide: Remotion or motion-reel, plus 12 directing rules |
 | Nothing new, just a review | Critique only, no changes |
 
 ## How it works
