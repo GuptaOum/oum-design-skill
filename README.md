@@ -1,73 +1,86 @@
 # Oum's Design Avengers
 
-**One plugin for modern web design and frontend development.**
-54 skills for design, motion, UX, review and React, led by one workflow that
-picks the right ones for your job.
+**One plugin for modern web design and frontend work.** Describe what you want
+in plain words. The `oum-design` workflow picks the right skills, commits to one
+design direction, builds it, and checks the result before calling it done.
 
 [![Version](https://img.shields.io/github/v/release/GuptaOum/oum-design-skill?label=version)](https://github.com/GuptaOum/oum-design-skill/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#credits-and-licence)
 ![Skills](https://img.shields.io/badge/skills-54-informational)
 
-## New here? Two steps
+**Contents:** [Quick start](#quick-start) · [What you can ask](#what-you-can-ask) ·
+[How it works](#how-it-works) · [What's inside](#whats-inside) ·
+[Requirements](#requirements) · [Safety](#safety) ·
+[Update or remove](#update-or-remove) · [Troubleshooting](#troubleshooting)
 
-**1. Install once.** Run this in your coding agent, or download the zip from the
+## Quick start
+
+**1. Install.** In your coding agent, run these one after the other:
+
+```
+/plugin marketplace add GuptaOum/oum-design-skill
+```
+
+```
+/plugin install oum-design-skill@oum-design
+```
+
+No commands? Download `oum-design-plugin-vX.Y.Z.zip` from the
 [latest release](https://github.com/GuptaOum/oum-design-skill/releases/latest)
-and upload it in your AI app's plugins section:
+and upload it in your AI app's plugins section.
+
+**2. Ask.** Start with "oum design":
 
 ```
-/plugin install oum-design-skill --marketplace GuptaOum/oum-design-skill
+oum design, make a website for my bakery
 ```
 
-**2. Say "oum design" and describe what you want, in plain words:**
+That is all you need to learn. You never have to pick a skill yourself.
 
-- "oum design, make a website for my bakery"
-- "oum design, my app's home screen looks confusing"
-- "oum design, I need slides for my college pitch"
+> Already have some of these skills installed on their own? Remove those copies
+> so they don't appear twice.
 
-That's all. You don't need to learn or choose any of the other skills:
-`oum-design` works out what you're building and loads what it needs.
+## What you can ask
 
-**It may ask you something.** A question about your project, or *"should I add
-this tool?"* You can always answer **"no, continue"**. Read any request to run
-or install something before you say yes.
+| You're building | Try saying | It follows |
+|---|---|---|
+| A website or landing page | "oum design, a landing page for my app" | The full design workflow |
+| A web app, dashboard or MVP | "oum design, my dashboard is too confusing" | SaaS track and app screen patterns |
+| 3D or WebGL for the web | "oum design, a 3D product hero" | 3D and shader guide |
+| An iOS app | "oum design, polish my SwiftUI screens" | Apple's interface guidelines |
+| An Android app | "oum design, review my Compose screens" | Material Design 3 |
+| A presentation | "oum design, slides for my college pitch" | Storyline and slide rules |
+| A video or motion graphics | "oum design, a 15-second launch video" | Remotion or motion-reel, with 12 directing rules |
+| Nothing new, just a review | "oum design, what's wrong with this page?" | Critique only, no changes |
 
-## Install
+You can also run it directly with `/oum-design-skill:oum-design`.
 
-```
-/plugin install oum-design-skill --marketplace GuptaOum/oum-design-skill
-```
+### Getting better results
 
-Or download the zip from the
-[latest release](https://github.com/GuptaOum/oum-design-skill/releases/latest)
-and upload it as a plugin. If you already have some of these skills installed,
-remove those copies so they don't appear twice.
-
-## Use it
-
-Say **"oum design"**, or run `/oum-design-skill:oum-design`. It works out what
-you're building from your words and your project folder, says what it
-understood, and asks one question only if it can't tell.
-
-| You're building | It follows |
-|---|---|
-| A website or landing page | The full design workflow |
-| A web app, dashboard or MVP | SaaS track and app screen patterns |
-| 3D or WebGL for the web | 3D and shader guide |
-| An iOS app | Apple's interface guidelines |
-| An Android app | Material Design 3 |
-| A presentation | Storyline and slide rules |
-| A video or motion graphics | Video guide: Remotion or motion-reel, plus 12 directing rules |
-| Nothing new, just a review | Critique only, no changes |
+- **Give it real material:** your logo, photos, screenshots and actual text.
+- **Name what you like:** one or two sites, or a style such as *minimal*,
+  *editorial* or *dark technical*.
+- **Say what matters:** who it's for and the one thing a visitor should do.
+- **React to the result.** "The hero feels empty" works better than "make it
+  nicer".
 
 ## How it works
 
 **Brief → Research → Direction → Build → Motion → Polish → Review → Verify**
 
-It runs only the steps your request needs, commits to one design direction,
-and checks the result in a real browser. Public pages also get a
-*Before you ship* check: speed, search previews, accessibility and wording.
+- It reads your project first and keeps the libraries you already use.
+- It runs only the steps your request needs.
+- It picks **one** direction instead of blending several.
+- It checks the result in a real browser, or on rendered frames for video.
+- Public pages also get a *Before you ship* check: speed, search previews,
+  accessibility and wording.
 
-## What you get
+It may ask a question about your project, or whether to add a tool. You can
+always answer **"no, continue"**.
+
+## What's inside
+
+**54 skills**, all included:
 
 | Job | Skills |
 |---|---|
@@ -82,11 +95,16 @@ and checks the result in a real browser. Public pages also get a
 | Native apps | ios-screens, write-swift, animate-expo |
 | Assets, video, testing | design-assets, motion-reel, break-ui |
 
-Plus **14 style directions** (minimal, editorial, Swiss, dark technical,
-Apple-like, glass, brutalist, playful, luxury, retro, organic, bento,
-immersive 3D, data-first).
+Plus **14 style directions**: minimal, editorial, Swiss, dark technical,
+Apple-like, glass, brutalist, playful, luxury, retro, organic, bento, immersive
+3D and data-first.
 
-## The team
+**Code libraries are not bundled.** When a project needs one (for example
+shadcn/ui, React Bits, Framer Motion, Three.js or Remotion), it is added to that
+project only.
+
+<details>
+<summary><b>Meet the team</b>: which tool does which job</summary>
 
 | Hero | Tool | Job |
 |---|---|---|
@@ -114,28 +132,80 @@ immersive 3D, data-first).
 | Hawkeye | Browser | Desktop and phone checks |
 | Hulk | break-ui | Stress tests |
 
-## Inspiration and templates
+</details>
+
+### Connectors (optional)
+
+MCP connectors are not bundled. The plugin works without them and gives you a
+link when one would help.
+
+| No account | Sign-in |
+|---|---|
+| Awwwards, Scrapling, Context7, Playwright, Chrome DevTools, Three.js | Figma, AnimatedWebs (some code is paid), Spline |
+
+### Inspiration and templates
 
 - **Learn from:** [Awwwards](https://www.awwwards.com),
   [AnimatedWebs](https://animatedwebs.com), [Godly](https://godly.website),
   [FWA](https://thefwa.com), [One Page Love](https://onepagelove.com)
 - **Build from:** [shadcn blocks](https://ui.shadcn.com/blocks),
   [HyperUI](https://hyperui.dev), [Magic UI](https://magicui.design),
-  [React Bits](https://reactbits.dev),
-  [Tremor](https://blocks.tremor.so), [HTML5 UP](https://html5up.net) (credit required)
+  [React Bits](https://reactbits.dev), [Tremor](https://blocks.tremor.so),
+  [HTML5 UP](https://html5up.net) (credit required)
 
-## Connectors (optional)
+## Requirements
 
-MCP connectors are not bundled. The plugin works without them, and asks you
-with a link when one would help. Nothing is installed without your yes.
+- A coding agent or AI app that supports plugins and skills.
+- For most web work: [Node.js](https://nodejs.org) and Git.
+- For video only:
+  - **Remotion:** Node 20.19+ or 22.13+.
+  - **motion-reel:** Node 18+, ffmpeg, [uv](https://docs.astral.sh/uv/) and
+    Playwright with Chromium.
 
-| No account | Sign-in |
+## Safety
+
+- Skills are instructions your agent follows, and some come with scripts. Read a
+  request to run or install something before you say yes.
+- `impeccable` downloads its own helper program from its GitHub releases the
+  first time it runs.
+- Connectors and some tools are outside services with their own terms and
+  privacy rules.
+- Check licences before commercial work. Some tools are free only up to a
+  point: Remotion, for example, needs a paid licence for organizations of more
+  than 3 people.
+
+## Update or remove
+
+Update to the latest version:
+
+```
+/plugin marketplace update oum-design
+```
+
+Remove:
+
+```
+/plugin uninstall oum-design-skill@oum-design
+```
+
+If you installed from a zip, upload the newer zip instead. What changed in each
+version is on the [releases page](https://github.com/GuptaOum/oum-design-skill/releases).
+
+## Troubleshooting
+
+| Problem | Try |
 |---|---|
-| Awwwards, Scrapling, Context7, Playwright, Chrome DevTools, Three.js | Figma, AnimatedWebs (some code is paid), Spline |
+| "oum design" does nothing | Restart the session, then run `/oum-design-skill:oum-design` |
+| A skill appears twice | Remove the copy you installed separately |
+| A tool is missing | Say "continue without it", or connect it when offered |
+| Still on the old version | Update the marketplace, then restart |
+
+Found a bug or have an idea?
+[Open an issue](https://github.com/GuptaOum/oum-design-skill/issues).
 
 ## Credits and licence
 
 The workflow and this repository are [MIT](LICENSE) © GuptaOum. The bundled
 skills belong to their authors and keep their own licences: see
-[CREDITS.md](CREDITS.md). `impeccable` downloads its own helper program from
-its GitHub releases the first time it runs.
+[CREDITS.md](CREDITS.md). The hero names are a playful label only; this project
+is not affiliated with Marvel.
