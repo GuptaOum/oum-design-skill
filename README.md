@@ -1,12 +1,13 @@
 # Oum's Design Avengers
 
 **One plugin for modern web design and frontend work.** Describe what you want
-in plain words. The `oum-design` workflow picks the right skills, commits to one
-design direction, builds it, and checks the result before calling it done.
+in plain words. This plugin adds **one skill**, a guide. It tells your AI which
+design skills and tools to use for your request, uses the ones you already have,
+offers the ones you are missing, and checks the result before calling it done.
 
 [![Version](https://img.shields.io/github/v/release/GuptaOum/oum-design-skill?label=version)](https://github.com/GuptaOum/oum-design-skill/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#credits-and-licence)
-![Skills](https://img.shields.io/badge/skills-54-informational)
+![Skills](https://img.shields.io/badge/skills-1_guide-informational)
 
 **Contents:** [Quick start](#quick-start) · [What you can ask](#what-you-can-ask) ·
 [How it works](#how-it-works) · [What's inside](#whats-inside) ·
@@ -37,8 +38,9 @@ oum design, make a website for my bakery
 
 That is all you need to learn. You never have to pick a skill yourself.
 
-> Already have some of these skills installed on their own? Remove those copies
-> so they don't appear twice.
+> The guide does not include the design skills it recommends. It checks what you
+> have installed and offers the rest, one at a time. Nothing is installed
+> without your yes.
 
 ## What you can ask
 
@@ -53,7 +55,7 @@ That is all you need to learn. You never have to pick a skill yourself.
 | A video or motion graphics | "oum design, a 15-second launch video" | Remotion or motion-reel, with 12 directing rules |
 | Nothing new, just a review | "oum design, what's wrong with this page?" | Critique only, no changes |
 
-You can also run it directly with `/oum-design-skill:oum-design`.
+You can also run it directly: type `/oum-design-skill`.
 
 ### Getting better results
 
@@ -80,7 +82,11 @@ always answer **"no, continue"**.
 
 ## What's inside
 
-**54 skills**, all included:
+**One skill** (`oum-design-skill`) with a short guide and eight reference files:
+the skill catalog, the design workflow, the toolbox, style ideas, app screens,
+platform guides, a video guide, and motion, 3D and asset guides.
+
+**Skills it can recommend** (not included; the AI checks which you have):
 
 | Job | Skills |
 |---|---|
@@ -98,6 +104,9 @@ always answer **"no, continue"**.
 Plus **14 style directions**: minimal, editorial, Swiss, dark technical,
 Apple-like, glass, brutalist, playful, luxury, retro, organic, bento, immersive
 3D and data-first.
+
+Each one has its source, a one-line "if missing" fallback and the install
+command in `skills/oum-design-skill/references/catalog.md`.
 
 **Code libraries are not bundled.** When a project needs one (for example
 shadcn/ui, React Bits, Framer Motion, Three.js or Remotion), it is added to that
@@ -188,15 +197,19 @@ Remove:
 /plugin uninstall oum-design-skill@oum-design
 ```
 
-If you installed from a zip, upload the newer zip instead. What changed in each
+If you installed from a zip, upload the newer zip instead.
+
+**Coming from 2.x?** Version 3 no longer includes the 53 individual skills.
+Install the ones you want from the sources in `catalog.md`, for example
+`npx skills add emilkowalski/skills --skill animate`. What changed in each
 version is on the [releases page](https://github.com/GuptaOum/oum-design-skill/releases).
 
 ## Troubleshooting
 
 | Problem | Try |
 |---|---|
-| "oum design" does nothing | Restart the session, then run `/oum-design-skill:oum-design` |
-| A skill appears twice | Remove the copy you installed separately |
+| "oum design" does nothing | Restart the session, then type `/oum-design-skill` |
+| A recommended skill is missing | Say "continue without it", or add it with the command the guide gives you |
 | A tool is missing | Say "continue without it", or connect it when offered |
 | Still on the old version | Update the marketplace, then restart |
 
@@ -205,7 +218,7 @@ Found a bug or have an idea?
 
 ## Credits and licence
 
-The workflow and this repository are [MIT](LICENSE) © GuptaOum. The bundled
-skills belong to their authors and keep their own licences: see
+The guide and this repository are [MIT](LICENSE) © GuptaOum. The skills it
+recommends belong to their authors and keep their own licences: see
 [CREDITS.md](CREDITS.md). The hero names are a playful label only; this project
 is not affiliated with Marvel.

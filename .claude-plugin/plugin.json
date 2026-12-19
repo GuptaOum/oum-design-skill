@@ -1,7 +1,7 @@
 {
   "name": "oum-design-skill",
-  "version": "2.4.0",
-  "description": "Design Avengers: an end-to-end web design workflow. Research, direction, build, motion, polish, review and verify, with a guide to motion libraries, WebGL and free design assets.",
+  "version": "3.0.0",
+  "description": "One skill that guides your AI through web, app, 3D, slide and video design: it says which design skills and tools to use for each request, uses the ones you have, and offers the ones you are missing.",
   "author": { "name": "GuptaOum", "url": "https://github.com/GuptaOum" },
   "homepage": "https://github.com/GuptaOum/oum-design-skill",
   "repository": "https://github.com/GuptaOum/oum-design-skill",
