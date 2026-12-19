@@ -201,5 +201,3 @@ couldn't check.
 - [ ] Concrete facts over vague claims; no lorem ipsum or placeholder text.
 - [ ] No invented numbers, quotes, logos or reviews; confirm real ones with
       the user.
-
-## Toolbox
