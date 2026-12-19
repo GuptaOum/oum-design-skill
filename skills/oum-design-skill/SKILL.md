@@ -27,11 +27,11 @@ name. The user never has to name a skill, and never has to say which one you pic
 6. **Look at the result** in a real browser, or on the real target, before calling it done.
 
 Say what you are doing in one line, for example: *"This is a confusing dashboard, so I'm using
-design-critique first."* Say nothing more about the routing unless the user asks.
+design-critique first."* The only other thing you may say about routing is a missing-skill offer (step 4).
 
 ## 1. What is the user asking for?
 
-Look at their words and attachments first, then the project folder.
+Look at their words and attachments first, then the project folder. The **Read** column is for when the lead skill is missing or the row has no lead skill: an installed lead brings its own guidance, so you don't need to read the file first.
 
 | In the request or project | Path | Read |
 |---|---|---|
@@ -51,11 +51,11 @@ Look at their words and attachments first, then the project folder.
 Project clues: `package.json` with next, react, vue, svelte or astro means web. `three` or
 `@react-three/fiber` means 3D. `.xcodeproj` or SwiftUI files mean iOS. `AndroidManifest.xml` or
 Compose means Android. `app.json` with expo, or `pubspec.yaml`, means cross-platform. `remotion`
-means video. Still unclear and it changes the work? Ask **one** question, with your best guess first.
+means video. Still unclear and it changes the work? Ask **one** question, with your best guess first (with no project to look at, offer two options).
 
 ## 2. Which lead skill
 
-Match the request to the **first row that fits**. Every name is a row in `references/catalog.md`,
+Match the request to the **most specific row**, not just the first one that fits ("a 3D hero" is the 3D row, "make it feel like Apple" is the Apple row). Every name is a row in `references/catalog.md`,
 which says when to use it and what to do if it's missing.
 
 | The request | Lead skill | Helpers, when their step comes |
@@ -64,9 +64,9 @@ which says when to use it and what to do if it's missing.
 | New website or landing page | `design-taste-frontend` | `web-design-system`, `frontend`, `animate`, `impeccable` |
 | "It looks generic or AI-made" | `design-taste-frontend` | `impeccable`, `no-ui-slop` |
 | Existing page: improve or polish | `web-review` | `emil-design-eng`, `impeccable` |
-| "Review", "what's wrong", "audit" (read-only) | `impeccable` | `design-critique`, `accessibility-audit` |
+| "Review", "what's wrong", "audit" (read-only: report, change nothing) | `impeccable` | `design-critique`, `accessibility-audit` |
 | New dashboard, SaaS or app screen | `build-ui` | `ui-states`, `impeccable` |
-| Existing screen that is confusing or messy | `design-critique` | `ui-states`, `ux-writing`, `information-architecture` |
+| Existing screen that is confusing, messy or hard to use (heuristics, not looks) | `design-critique` | `ui-states`, `ux-writing`, `information-architecture` |
 | A screenshot or mockup to match | `ui-from-screenshot` | `ui-states` |
 | Animation on the web | `animate` | `choreograph`, `animation-performance` |
 | Motion feels wrong, jumpy or too much | `review-animations` | `interrupt-ui`, `remove-animations` |
@@ -109,7 +109,7 @@ For each skill you plan to use:
    couldn't load.
 
 Installed means: **load it with your skill tool and follow it now.** This guide only decides *which*
-and *when*; the skill decides *how*. If two copies match, prefer the exact name.
+and *when*; the skill decides *how*. If both a bare name and a `<plugin>:<name>` copy are listed, use whichever your session lists.
 
 ## 4. Missing? Offer, then carry on
 
@@ -121,6 +121,8 @@ When a missing skill would **clearly change the result**, tell the user once, be
 - Take the source and the fallback from `references/catalog.md`.
 - **Never install anything without the user's yes.** These are third-party projects, so suggest they
   look over the source first.
+- **Offer and continue in the same turn.** Put every offer in one message before you build, then carry on with the fallback. Don't stop to wait for an answer.
+- When the lead is missing but a helper is installed, start with the lead's fallback and load the installed helper at its step. Offer the lead; offer a missing helper only if it would clearly change the result.
 - At most three offers per request. Never ask twice about the same skill. Don't ask for a skill that
   wouldn't change the result.
 - "Continue" or no answer means: use the fallback and go on. Say in one line that you did.

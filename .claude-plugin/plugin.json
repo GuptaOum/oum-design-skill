@@ -1,6 +1,6 @@
 {
   "name": "oum-design-skill",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "One skill that guides your AI through web, app, 3D, slide and video design: it says which design skills and tools to use for each request, uses the ones you have, and offers the ones you are missing.",
   "author": { "name": "GuptaOum", "url": "https://github.com/GuptaOum" },
   "homepage": "https://github.com/GuptaOum/oum-design-skill",

@@ -3,6 +3,8 @@
 Every skill this guide may recommend: what it is for, where it comes from, and what to do
 if it is not installed. None of them ships with this plugin.
 
+The name in brackets after a skill is its source's short name; the full address is in **Sources** at the end.
+
 **How to read a row:** *Use it when* tells you the request that calls for it. *If missing* is
 what to do instead, so the task never stops. Names are the skill's own name. Some agents show
 it as `<plugin>:<name>`; that is the same skill.
