@@ -1,13 +1,13 @@
 {
   "name": "oum-design",
   "owner": { "name": "GuptaOum", "url": "https://github.com/GuptaOum" },
-  "metadata": { "description": "Oum's design workflow skills", "version": "3.0.2" },
+  "metadata": { "description": "Oum's design workflow skills", "version": "3.0.3" },
   "plugins": [
     {
       "name": "oum-design-skill",
       "source": "./",
       "description": "One design guide skill: which skills and tools to use for each request, with install offers for missing ones.",
-      "version": "3.0.2",
+      "version": "3.0.3",
       "category": "design"
     }
   ]

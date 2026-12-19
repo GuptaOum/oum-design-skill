@@ -43,6 +43,17 @@ own. Pick 3–5 references that fit the subject and say what you take from each.
 | https://onepagelove.com, https://land-book.com, https://www.lapa.ninja | Landing pages by category |
 | https://www.siteinspire.com | Editorial and studio sites |
 | https://mobbin.com | Real app screens and flows (limited free tier) |
+| https://httpster.net | Bold, offbeat and experimental sites |
+| https://www.saaspo.com | SaaS landing pages, section by section |
+| https://refero.design | Real web and app screens, searchable by pattern |
+| https://pageflows.com | Recorded user flows: sign-up, checkout, onboarding |
+| https://screenlane.com | Mobile app screens and UI patterns |
+| https://dribbble.com, https://www.behance.net | Visual styles, icons, illustration and case studies. Pretty shots, not working pages: use for mood, never for layout or usability |
+| https://savee.com, https://www.pinterest.com | Mood boards: photography, textures, colour, 3D, posters |
+| https://www.typewolf.com, https://fontsinuse.com | Font pairings, and real fonts in real use |
+| https://coolors.co | Colour palettes: build, check and export one |
+
+**Which to open first:** a whole site or landing page → Awwwards, Godly, Land-book. A SaaS page → Saaspo, Land-book. An app screen or flow → Mobbin, Refero, Page Flows, Screenlane. Experimental or bold → Httpster, FWA, CSS Design Awards. Mood, colour or type only → Savee, Coolors, Typewolf. Say which two or three you used and what you took from each. If you can't open a site (blocked, or it needs a sign-in), say so and use the next one.
 
 **Use (templates and blocks you may build from; check each licence):**
 
