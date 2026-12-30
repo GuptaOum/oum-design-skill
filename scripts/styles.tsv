@@ -1,0 +1,85 @@
+# file|group|mode|canvas|accent|headline font|look. "-" = read from the file's tokens; "@key" = that colour token.
+clickhouse|dev|dark|-|-|-|Near-black with electric yellow used sparingly; big yellow stats, code in dark cards
+composio|dev|dark|-|-|-|Near-black, one deep electric blue, terminal-style panels with a spotlight glow
+cursor|dev|light|-|-|-|Warm cream page, light-weight headlines, one orange; calm for a code tool
+expo|dev|light|-|@text-link|-|White with a soft sky wash, black buttons, small blue links
+hashicorp|dev|dark|-|@accent-blue|-|Black enterprise base; one accent colour per product line
+mintlify|dev|mixed|-|@brand-green|-|Sky-gradient heroes, dense three-column docs, black pills and mint green
+mongodb|dev|mixed|-|-|-|Deep teal heroes with bright green pills, white documentation pages
+ollama|dev|light|-|-|-|Almost nothing: white page, one black pill, one command line, one drawing
+opencode.ai|dev|light|-|-|-|Everything in monospace on warm cream; reads like a manual page
+posthog|dev|light|-|-|-|Cream page, hand-drawn mascots, yellow-orange button; friendly engineering blog
+raycast|dev|dark|-|@accent-blue|-|Near-black, hairline borders, command-palette cards, white pill button
+resend|dev|dark|-|@accent-orange|-|Pure black with one huge elegant serif headline; quiet everything else
+sanity|dev|dark|#0b0b0b|#f36458|waldenburgNormal|Night-time command centre: near-black, coral-red action, tight structure
+sentry|dev|dark|@surface-night|@accent-lime|-|Purple-violet midnight, lime accents, sticker-style characters
+supabase|dev|light|-|-|-|White and near-black with one emerald button; dense product shots
+vercel|dev|light|-|@link|-|Black on near-white, strict grid, one colourful mesh gradient in the hero
+voltagent|dev|dark|-|-|-|Near-black, single electric green, code editor in the hero, grid of dark cards
+warp|dev|dark|-|-|-|Warm charcoal instead of black, understated buttons, terminal pictures
+claude-ai|ai|light|-|-|-|Cream page, serif headlines, coral button; warm and bookish
+cohere|ai|mixed|-|@coral|-|White editorial space, deep green-black bands, rounded media cards
+elevenlabs|ai|light|-|@gradient-peach|-|Off-white magazine look, very light headlines, soft pastel gradient orbs
+lovable|ai|light|#f7f4ed|#1c1c1c|Camera Plain Variable|Parchment page, charcoal text, notebook warmth, almost no colour
+minimax|ai|light|-|@brand-coral|-|White page, black pills, bright gradient card for each product
+mistral.ai|ai|light|-|-|-|Sunset gradients from mustard to red over mountains, cream surfaces, serif hero
+replicate|ai|light|-|-|-|Cream lab notebook meets print magazine; huge headlines, hot orange
+runwayml|ai|dark|#000000|#ffffff|abcNormal|Film-reel feel: full-screen photos and video, almost no interface
+together.ai|ai|mixed|-|@accent-orange|-|Near-black heroes with one orange-magenta-periwinkle gradient, white content bands
+x.ai|ai|dark|-|@accent-sunset|-|Near-black, white outlined pills, monospaced capitals, rare sunset glow
+airtable|saas|light|-|@signature-coral|-|White and sober, broken up by full-width coral, forest and peach cards
+cal|saas|light|-|@brand-accent|-|White, black buttons, soft rounded cards showing the real product
+clay|saas|light|-|@brand-pink|-|Clay-like 3D illustrations with hot pink, teal, lavender and ochre cards
+intercom|saas|light|-|@fin-orange|-|Cream ground, white hairline cards, product screenshots, scarce orange
+linear.app|saas|dark|-|-|-|Near-black, dense and precise, lavender-blue used only where it matters
+miro|saas|light|-|@brand-yellow|-|White with canary yellow and sticky-note pastels; playful, busy boards
+notion|saas|mixed|-|-|-|Navy hero, purple pill, pastel feature cards, friendly drawings
+slack|saas|light|-|-|-|Aubergine purple, lavender-cream gradients, product mockups in soft pastel
+superhuman|saas|mixed|-|@surface-violet-soft|-|Deep indigo hero with a violet sky, then a quiet white page
+zapier|saas|light|-|-|-|Warm cream, coffee-brown text, one strong orange
+figma|design|light|-|@accent-magenta|-|Strict black and white, interrupted by huge lime, lilac, mint and pink blocks
+framer|design|dark|-|@accent-blue|-|Black artboard, tight white headlines, glowing magenta-violet-orange panels
+webflow|design|light|-|@accent-blue-info|-|White and near-black with a five-colour accent set, one per product area
+binance|finance|dark|@canvas-dark|-|-|Near-black with iconic yellow; order forms flip to a light theme
+coinbase|finance|light|-|-|-|White, calm, one trusted blue, light-weight headlines
+kraken|finance|light|#ffffff|#7132f5|Kraken-Brand|White with a strong purple; clean and direct
+mastercard|finance|light|#F3F0EE|#CF4500|MarkForMC|Putty-cream page, giant pills and circles, burnt orange; premium report feel
+mercury|finance|mixed|-|-|-|Ink-violet night home page, pale product pages, one indigo pill
+nerdwallet|finance|light|-|-|-|One deep green with mint tints, square corners, dense comparison tables
+revolut|finance|mixed|@canvas-dark|-|-|Black and white bands, enormous headlines, cobalt-violet and saturated product colours
+stripe|finance|light|-|-|-|White with navy text, indigo button, flowing gradient mesh, thin headlines
+wise|finance|light|-|-|-|Extra-heavy black headlines, bright lime green, sage backgrounds
+hp|corporate|light|-|-|-|White paper look, electric blue action, angular chevrons, navy closing bands
+ibm|corporate|light|-|-|-|Flat and square, light-weight headlines, one blue; textbook enterprise grid
+nvidia|corporate|mixed|-|-|-|Black heroes, white body, sharp corners, saturated green
+oracle|corporate|light|-|-|-|Warm greys only, charcoal buttons, serif product headlines
+sap|corporate|light|-|-|-|White, two greys and one blue; feels like an application frame
+vodafone|corporate|mixed|-|-|-|Photo heroes with massive uppercase headlines and scarlet buttons
+airbnb|consumer|light|-|-|-|White, photo-first cards, generous space, one coral-red
+apple|consumer|mixed|-|-|-|Museum-like product tiles alternating light and dark, one blue, no decoration
+dji|consumer|light|-|-|-|Product showroom: big studio photos in square tiles, blue pills, sticky buy bar
+jobright|consumer|light|-|-|-|Energetic mint green with black pills and condensed headlines
+meta|consumer|light|-|-|-|White, large product photo cards, pill buttons, cobalt for buying
+mydealz|consumer|light|-|-|-|Very dense feed of white cards with voting; green, round, scannable
+nike|consumer|light|-|@sale|-|Towering uppercase headlines on photos, plain black-and-white shop below
+oura|consumer|light|-|-|-|Warm paper, elegant serif, earth tones, calm wellness photography
+pinterest|consumer|light|-|-|-|Masonry photo grid, soft cream interface, red button
+shopify|consumer|mixed|@canvas-night|@aloe-10|-|Cinematic black story pages, then cream and mint pricing pages
+starbucks|consumer|light|#f2f0eb|#00754A|SoDoSans|Cream café tones with layered greens; warm retail and rewards
+uber|consumer|light|-|-|-|Black and white, everything clickable is a pill, simple illustrations
+bmw|cars|light|-|-|-|Settled corporate car site: light page, navy bands, blue buttons, model grid
+bmw-m|cars|dark|-|@m-red|-|Motorsport black, uppercase headlines, thin blue-navy-red stripe
+bugatti|cars|dark|-|-|-|Black, white wide-spaced capitals and photographs; no accent at all
+ferrari|cars|dark|-|-|-|Cinematic near-black with racing red kept for key moments
+lamborghini|cars|dark|#000000|#FFC000|LamboType|True black stage, gold action, sharp uppercase type
+renault|cars|light|-|-|-|Black and white with sunlight yellow, square edges, large car photos
+tesla|cars|light|#FFFFFF|#3E6AE1|Universal Sans Display|Full-screen photo, one blue button, almost no interface
+1win|media|dark|-|-|-|Dense dark game tiles, vivid green and blue buttons, live panels
+aljazeera|media|light|-|-|-|Hard news: dense headline stacks on white, orange markers, red for live
+playstation|media|mixed|@canvas-dark|-|-|Black, white and blue chapters that scroll like a launch trailer
+spacex|media|dark|@canvas-night|@on-primary|-|Black, full-screen rockets, uppercase headlines, one outlined button per band
+spotify|media|dark|#121212|#1ed760|SpotifyMixUITitle|Dark listening room where cover art brings the colour; green play button
+theverge|media|dark|#131313|#3cffd0|Manuka|Near-black with acid mint and ultraviolet blocks, enormous heavy headlines
+wired|media|light|-|@link|-|Printed magazine on the web: tall serif headlines, black and white
+dell-1996|retro|light|-|-|-|1996 catalogue web: black frame, flat colour ribbons, sticker bursts
+nintendo-2001|retro|light|-|-|-|2001 console look: bevelled metal panels, amber glow, periwinkle

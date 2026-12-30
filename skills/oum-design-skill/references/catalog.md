@@ -1,7 +1,8 @@
 # Skill catalog
 
 Every skill this guide may recommend: what it is for, where it comes from, and what to do
-if it is not installed. None of them ships with this plugin.
+if it is not installed. None of them ships with this plugin. (Brand styles do: they are looks,
+not skills, and live in `brand-styles.md`.)
 
 The name in brackets after a skill is its source's short name; the full address is in **Sources** at the end.
 
@@ -9,7 +10,7 @@ The name in brackets after a skill is its source's short name; the full address 
 what to do instead, so the task never stops. Names are the skill's own name. Some agents show
 it as `<plugin>:<name>`; that is the same skill.
 
-**Installing (only with the user's yes):** `npx skills add <source> --skill <name>`. Or copy the
+**Installing (the user runs it, or you do after a clear yes):** `npx skills add <source> --skill <name>`. Or copy the
 skill's folder from its repository into the agent's skills folder. Each group below names its
 source. These are third-party projects: tell the user to look over the source first.
 
@@ -53,7 +54,7 @@ source. These are third-party projects: tell the user to look over the source fi
 |---|---|---|
 | `design-systems` (design-skills) | Tokens, components, naming, governance | Define tokens first as CSS variables, then components from them |
 | `design-ops` (design-skills) | Sprints, handoff, QA process | Write a short checklist for handoff and QA |
-| `web-design-system` (uxkin) | Choose a direction from real sites and write it as DESIGN.md | Write DESIGN.md yourself: colours with roles, type, spacing, radius, shadows |
+| `web-design-system` (uxkin) | Choose a direction from real sites and write it as DESIGN.md | Start from a style in `brand-styles.md`, or write DESIGN.md yourself: colours with roles, type, spacing, radius, shadows |
 | `design-md` (uxkin) | Write or update a DESIGN.md from what the project really uses | Read the stylesheet and components, then list the values and rules |
 | `tabler-ui` (zizi-skills) | The project uses Tabler for app screens | Use the project's own components |
 
@@ -126,7 +127,8 @@ Say it once, in this form, then carry on whatever the answer:
 > "This would go better with **<skill>**: <what it adds>. It comes from <source>. To add it:
 > `npx skills add <source> --skill <name>`. Add it, or should I continue with <fallback>?"
 
-Never install without a yes. Never ask twice for the same skill in one task. At most three
+The user can run the command themselves, or say yes and you run it. No terminal: they can download the
+skill's folder from its source. Never install without a yes. Never ask twice for the same skill in one task. At most three
 offers per request, only for skills that would clearly change the result.
 
 ## A starter set

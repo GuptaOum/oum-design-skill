@@ -4,6 +4,8 @@
 in plain words. This plugin adds **one skill**, a guide. It tells your AI which
 design skills and tools to use for your request, uses the ones you already have,
 offers the ones you are missing, and checks the result before calling it done.
+It also includes **84 ready brand styles**, so "make it look like Linear" starts
+from exact colours, type and spacing.
 
 [![Version](https://img.shields.io/github/v/release/GuptaOum/oum-design-skill?label=version)](https://github.com/GuptaOum/oum-design-skill/releases/latest)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](#credits-and-licence)
@@ -24,6 +26,12 @@ offers the ones you are missing, and checks the result before calling it done.
 
 ```
 /plugin install oum-design-skill@oum-design
+```
+
+Using another AI that supports skills (such as Codex or Gemini CLI)?
+
+```
+npx skills add GuptaOum/oum-design-skill
 ```
 
 No commands? Download `oum-design-plugin-vX.Y.Z.zip` from the
@@ -53,6 +61,7 @@ That is all you need to learn. You never have to pick a skill yourself.
 | An Android app | "oum design, review my Compose screens" | Material Design 3 |
 | A presentation | "oum design, slides for my college pitch" | Storyline and slide rules |
 | A video or motion graphics | "oum design, a 15-second launch video" | Remotion or motion-reel, with 12 directing rules |
+| Something with a familiar look | "oum design, a dashboard like Linear" | The right design skill plus that brand's style |
 | Nothing new, just a review | "oum design, what's wrong with this page?" | Critique only, no changes |
 
 You can also run it directly: type `/oum-design-skill`.
@@ -82,8 +91,8 @@ always answer **"no, continue"**.
 
 ## What's inside
 
-**One skill** (`oum-design-skill`) with a short guide and eight reference files:
-the skill catalog, the design workflow, the toolbox, style ideas, app screens,
+**One skill** (`oum-design-skill`) with a short guide and nine reference files:
+the skill catalog, the brand style guide, the design workflow, the toolbox, style ideas, app screens,
 platform guides, a video guide, and motion, 3D and asset guides.
 
 **Skills it can recommend** (not included; the AI checks which you have):
@@ -100,6 +109,18 @@ platform guides, a video guide, and motion, 3D and asset guides.
 | Polish | emil-design-eng, apple-design, mobile-native, fix-layout-shift |
 | Native apps | ios-screens, write-swift, animate-expo |
 | Assets, video, testing | design-assets, motion-reel, break-ui |
+
+**84 brand styles** (included): exact colours, type, spacing and component rules
+for looks such as Linear, Stripe, Notion, Apple, Airbnb, Figma, Vercel and
+Spotify, sorted by industry and by feeling. The AI reads the index, then opens
+only the one it needs.
+
+**50 more styles** (not included): GitHub, OpenAI, PayPal, Tailwind and others
+have a licence that forbids republishing. The guide gives you the command to
+download one, and waits for your answer.
+
+Brand styles are unofficial. Use the look for your own product; never copy a
+logo, name or page.
 
 Plus **14 style directions**: minimal, editorial, Swiss, dark technical,
 Apple-like, glass, brutalist, playful, luxury, retro, organic, bento, immersive
@@ -210,15 +231,32 @@ version is on the [releases page](https://github.com/GuptaOum/oum-design-skill/r
 |---|---|
 | "oum design" does nothing | Restart the session, then type `/oum-design-skill` |
 | A recommended skill is missing | Say "continue without it", or add it with the command the guide gives you |
+| It asks to download a style | Run the command it shows, say "yes, do it", or pick the similar style it offers |
+| You also have `awesome-design-md` | Fine: the guide reads its files. Turn it off if both answer the same request |
 | A tool is missing | Say "continue without it", or connect it when offered |
 | Still on the old version | Update the marketplace, then restart |
 
 Found a bug or have an idea?
 [Open an issue](https://github.com/GuptaOum/oum-design-skill/issues).
 
+## For maintainers
+
+Styles are listed in `scripts/styles.tsv`. After adding or updating one, run
+(Python 3.9+ with PyYAML):
+
+```
+python scripts/styles.py build
+```
+
+```
+python scripts/styles.py check
+```
+
+The check fails if a style with the getdesign.md License is ever added.
+
 ## Credits and licence
 
-The guide and this repository are [MIT](LICENSE) © GuptaOum. The skills it
-recommends belong to their authors and keep their own licences: see
-[CREDITS.md](CREDITS.md). The hero names are a playful label only; this project
+The guide and this repository are [MIT](LICENSE) © GuptaOum. The
+included brand styles are MIT © VoltAgent. The skills it recommends belong to
+their authors and keep their own licences: see [CREDITS.md](CREDITS.md). The hero names are a playful label only; this project
 is not affiliated with Marvel.

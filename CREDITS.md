@@ -1,4 +1,21 @@
-# Recommended skills
+# Credits
+
+## Included brand styles
+
+The 84 style files in `skills/oum-design-skill/references/brand-styles/` are from
+[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md), MIT, copyright (c)
+2026 VoltAgent (commit 990a5dc, 21 December 2026). The licence text is in the same folder.
+Changes: the front matter of `elevenlabs`, `raycast` and `supabase` was repaired so it can be parsed, `claude` was renamed `claude-ai`,
+and the index and guide were written for this project.
+
+Another 50 styles in that collection carry the [getdesign.md License](https://getdesign.md/license),
+which does not allow republishing. They are **not included**. The guide only names them and shows the
+user how to download them from the original source.
+
+The styles are unofficial descriptions of public websites. Brand names belong to their owners, who
+do not endorse this project.
+
+## Recommended skills
 
 Version 3 does not include these skills. The guide recommends them and links to their
 authors. Each skill keeps its own licence, shown in its repository.

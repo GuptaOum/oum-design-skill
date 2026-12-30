@@ -1,0 +1,7 @@
+# Styles that must NOT be bundled: their files carry the getdesign.md License, which forbids republishing.
+dev|algolia bitbucket circleci databricks docker gitbook github gitlab huggingface jenkins langchain netlify nuxt planetscale prisma retool snowflake storybook svelte tailwindcss vite
+ai|anthropic character deepseek gemini midjourney openai perplexity replit suno v0
+saas|arc basecamp dribbble gamma ghost loom mixpanel monday sketch todoist
+finance|chase paypal ramp squareup
+corporate|deloitte mckinsey palantir
+consumer|threads ysl
