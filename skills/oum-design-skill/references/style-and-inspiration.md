@@ -24,6 +24,10 @@ taste; if unsure, offer three very different ones and let them choose.
 | Immersive 3D | Experiential | One WebGL scene that carries the story |
 | Data-first | Tool, product | Tables and charts first, decoration last |
 
+**Want exact values for one of these?** `brand-styles/INDEX.md` has a *Pick by
+feeling* table that leads to ready colours, type and spacing. Read
+`brand-styles.md` before using one.
+
 These are starting points, not templates: mix only with a reason, and keep
 contrast and readability in every style.
 

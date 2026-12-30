@@ -62,7 +62,7 @@ dots", "too technical") holds for the whole chat.
 | "premium", "wow", "award-winning" | Research on Awwwards, one strong hero moment | More than one big effect |
 | "fast", "hackathon", "today" | SaaS track, ready pages and sections | Custom 3D, long research |
 | "messy", "confusing", "too technical" | App screen patterns, fewer things on screen | New features, new decoration |
-| "like <product>" | Screenshots of that product for its patterns | Its logo, name or exact layout |
+| "like <product>" | Its brand style (`brand-styles.md`) for colour, type and spacing; screenshots for its patterns | Its logo, name or exact layout |
 | "don't change much", "just fix" | Steps 5, 6 and 7 | Redesign, new libraries |
 
 **2. Read the project** (`package.json`, the styles, one or two pages).
@@ -144,7 +144,9 @@ patterns; never copy a site.
 
 **2. Direction.** Commit to **one** idea: composition, type pairing, palette,
 imagery and a section-by-section plan, taken from the subject itself rather
-than category defaults. Write it down briefly so later steps don't drift.
+than category defaults. If the user chose a brand style, it is the direction:
+fill in its style card (`brand-styles.md`) and plan the sections from the
+user's own content. Write it down briefly so later steps don't drift.
 Mixing three references produces mush.
 
 **3. Build.** Use the project's own stack. Set design tokens first (colour,
